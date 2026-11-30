@@ -130,6 +130,31 @@
     ]
   },
   {
+    "id": "11dd06a289aa",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "NP or PA - Cardiothoracic Inpatient",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/96455/np-or-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-08-12",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "MD",
+    "probability": "moderate",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "ICU / Critical Care",
+      "Inpatient"
+    ]
+  },
+  {
     "id": "6f0263094020",
     "hospital": "Johns Hopkins Medicine (Johns Hopkins Bayview Medical Center)",
     "title": "Physician Assistant Resident - Emergency Medicine",
@@ -150,6 +175,30 @@
     "requirements": [
       "Trauma",
       "ICU / Critical Care"
+    ]
+  },
+  {
+    "id": "7376d89c4c7d",
+    "hospital": "Sibley Memorial Hospital (Johns Hopkins)",
+    "title": "Malignant Hematology Oncology Inpatient - Acute Care NP / PA",
+    "location": "Washington, DC (MD Border)",
+    "url": "https://jobs.hopkinsmedicine.org/job/84275/app-oncology-breast-gyn-nursing-us-dc-washington-sibley-memorial-hospital/",
+    "posted_date": "2026-09-22",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "MD",
+    "probability": "moderate",
+    "specialty": "Emergency Medicine (ER)",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Weekends",
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "Inpatient"
     ]
   },
   {
@@ -179,16 +228,16 @@
     ]
   },
   {
-    "id": "990d757bdaa9",
+    "id": "f351b677628c",
     "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Surgical",
+    "title": "NP or PA - Cardiothoracic Inpatient - Rotating shift",
     "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/101276/physician-assistant-i-surgical-physician-assistant-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-09-16",
+    "url": "https://jobs.hopkinsmedicine.org/job/101549/aprn-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-08-20",
     "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "MD",
-    "probability": "high",
+    "probability": "moderate",
     "specialty": "Surgery",
     "is_top_specialty": true,
     "is_outside_nyc": false,
@@ -197,6 +246,9 @@
     "salary_min_annual": null,
     "shift": "Rotating",
     "requirements": [
+      "ACLS",
+      "BLS",
+      "ICU / Critical Care",
       "Inpatient"
     ]
   },
@@ -224,17 +276,17 @@
     ]
   },
   {
-    "id": "11dd06a289aa",
+    "id": "a2b035bac11e",
     "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "NP or PA - Cardiothoracic Inpatient",
+    "title": "Physician Assistant I - Trauma",
     "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/96455/np-or-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-08-12",
+    "url": "https://jobs.hopkinsmedicine.org/job/92763/physician-asst-trauma-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2025-11-10",
     "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "match_reason": "New Grad Welcome: 'physician assistant i'",
     "hub": "MD",
-    "probability": "moderate",
-    "specialty": "Surgery",
+    "probability": "high",
+    "specialty": "Emergency Medicine (ER)",
     "is_top_specialty": true,
     "is_outside_nyc": false,
     "borough_tag": null,
@@ -243,8 +295,31 @@
     "shift": "Rotating",
     "requirements": [
       "ACLS",
+      "ATLS",
       "BLS",
-      "ICU / Critical Care",
+      "Inpatient",
+      "On-Call"
+    ]
+  },
+  {
+    "id": "990d757bdaa9",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "Physician Assistant I - Surgical",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/101276/physician-assistant-i-surgical-physician-assistant-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-09-16",
+    "is_new_grad_friendly": true,
+    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "hub": "MD",
+    "probability": "high",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
       "Inpatient"
     ]
   },
@@ -270,81 +345,6 @@
       "ACLS",
       "BLS",
       "ICU / Critical Care",
-      "Inpatient",
-      "On-Call"
-    ]
-  },
-  {
-    "id": "7376d89c4c7d",
-    "hospital": "Sibley Memorial Hospital (Johns Hopkins)",
-    "title": "Malignant Hematology Oncology Inpatient - Acute Care NP / PA",
-    "location": "Washington, DC (MD Border)",
-    "url": "https://jobs.hopkinsmedicine.org/job/84275/app-oncology-breast-gyn-nursing-us-dc-washington-sibley-memorial-hospital/",
-    "posted_date": "2026-09-22",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "MD",
-    "probability": "moderate",
-    "specialty": "Emergency Medicine (ER)",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Weekends",
-    "requirements": [
-      "ACLS",
-      "BLS",
-      "Inpatient"
-    ]
-  },
-  {
-    "id": "f351b677628c",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "NP or PA - Cardiothoracic Inpatient - Rotating shift",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/101549/aprn-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-08-20",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "MD",
-    "probability": "moderate",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "ACLS",
-      "BLS",
-      "ICU / Critical Care",
-      "Inpatient"
-    ]
-  },
-  {
-    "id": "a2b035bac11e",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Trauma",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/92763/physician-asst-trauma-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2025-11-10",
-    "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
-    "hub": "MD",
-    "probability": "high",
-    "specialty": "Emergency Medicine (ER)",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "ACLS",
-      "ATLS",
-      "BLS",
       "Inpatient",
       "On-Call"
     ]
@@ -1248,26 +1248,6 @@
     ]
   },
   {
-    "id": "465db59e021c",
-    "hospital": "Inova Loudoun Hospital (VA)",
-    "title": "Medical Hospitalist APP (NP/PA) Loudoun",
-    "location": "Leesburg, VA",
-    "url": "https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/669945",
-    "posted_date": "2026-11-18",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "VA",
-    "probability": "moderate",
-    "specialty": "Internal Medicine",
-    "is_top_specialty": false,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": null,
-    "requirements": []
-  },
-  {
     "id": "d1aa02f0d1c7",
     "hospital": "Inova Health System",
     "title": "Inpatient Heart Failure/Transplant Advanced Practice Provider (NP/PA)",
@@ -1553,30 +1533,6 @@
     ]
   },
   {
-    "id": "24fb3f05d389",
-    "hospital": "NewYork-Presbyterian (NYP)",
-    "title": "Physician Assistant - Internal Medicine - Nights - NYP/Westchester - Bronxville, NY",
-    "location": "NYP/Westchester",
-    "url": "https://nyp.wd1.myworkdayjobs.com/en-US/nypcareers/job/NYPWestchester/Physician-Assistant---Internal-Medicine---Nights---NYP-Westchester---Bronxville--NY_00890207",
-    "posted_date": "Posted 30 Days Ago",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "NYC",
-    "probability": "moderate",
-    "specialty": "Internal Medicine",
-    "is_top_specialty": false,
-    "is_outside_nyc": true,
-    "borough_tag": "Westchester (Outside City)",
-    "salary_range": "$161k \u2013 $210k/yr",
-    "salary_min_annual": 161000,
-    "shift": "Nights",
-    "requirements": [
-      "ACLS",
-      "BLS",
-      "Inpatient"
-    ]
-  },
-  {
     "id": "21a4c0583564",
     "hospital": "NewYork-Presbyterian (NYP)",
     "title": "Physician Assistant - Inpatient Medicine Hospitalist Service | Full-Time, Days",
@@ -1598,29 +1554,6 @@
       "ACLS",
       "BLS",
       "NYS Infection Control",
-      "Inpatient"
-    ]
-  },
-  {
-    "id": "34ead0f32143",
-    "hospital": "NewYork-Presbyterian (NYP)",
-    "title": "Physician Assistant - Transplant Surgery - Nights - NYP/Columbia University Medical Center",
-    "location": "NYP/Columbia University Irving Medical Center",
-    "url": "https://nyp.wd1.myworkdayjobs.com/en-US/nypcareers/job/NYPColumbia-University-Irving-Medical-Center/Physician-Assistant---Transplant-Surgery---Nights---NYP-Columbia-University-Medical-Center_00886427",
-    "posted_date": "Posted 30+ Days Ago",
-    "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'open to new grads'",
-    "hub": "NYC",
-    "probability": "high",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": "Manhattan",
-    "salary_range": "$161k \u2013 $210k/yr",
-    "salary_min_annual": 161000,
-    "shift": "Nights",
-    "requirements": [
-      "Operating Room",
       "Inpatient"
     ]
   },
@@ -1671,52 +1604,6 @@
       "BLS",
       "NYS Infection Control",
       "Inpatient"
-    ]
-  },
-  {
-    "id": "8a732d716b55",
-    "hospital": "NewYork-Presbyterian (NYP)",
-    "title": "Physician Assistant - Thoracic Surgery Service - Days - NYP/Columbia University Medical Center",
-    "location": "NYP/Columbia University Irving Medical Center",
-    "url": "https://nyp.wd1.myworkdayjobs.com/en-US/nypcareers/job/NYPColumbia-University-Irving-Medical-Center/Physician-Assistant---Thoracic-Surgery-Service---Days---NYP-Columbia-University-Medical-Center_00886802-1",
-    "posted_date": "Posted 27 Days Ago",
-    "is_new_grad_friendly": true,
-    "match_reason": "1 Year Preferred: '1 year of experience'",
-    "hub": "NYC",
-    "probability": "moderate",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": "Manhattan",
-    "salary_range": "$161k \u2013 $210k/yr",
-    "salary_min_annual": 161000,
-    "shift": "Days",
-    "requirements": [
-      "Robotic Surgery",
-      "Inpatient",
-      "Weekend / Holiday"
-    ]
-  },
-  {
-    "id": "8c8957d2647a",
-    "hospital": "NewYork-Presbyterian (NYP)",
-    "title": "Physician Assistant I - Primary Care/Outpatient Practice - Days - NYP/Queens Medical Group",
-    "location": "NYP/Queens Medical Group",
-    "url": "https://nyp.wd1.myworkdayjobs.com/en-US/nypcareers/job/NYPQueens-Medical-Group/Physician-Assistant-I---Internal-Medicine---Days---NYP-Queens-Medical-Group_00887882",
-    "posted_date": "Posted 30+ Days Ago",
-    "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'new graduates who have completed'",
-    "hub": "NYC",
-    "probability": "high",
-    "specialty": "Primary Care",
-    "is_top_specialty": false,
-    "is_outside_nyc": false,
-    "borough_tag": "Queens",
-    "salary_range": "$161k \u2013 $192k/yr",
-    "salary_min_annual": 161000,
-    "shift": "Days",
-    "requirements": [
-      "Outpatient / Clinic"
     ]
   },
   {
@@ -3032,35 +2919,6 @@
     ]
   },
   {
-    "id": "9d04c5d7fec4",
-    "hospital": "NYU Langone Health",
-    "title": "Nurse Practitioner or Physician Assistant - Critical Care - Full Time Days",
-    "location": "Patchogue, NY",
-    "url": "https://jobs.nyulangone.org/job/23900092/nurse-practitioner-or-physician-assistant-critical-care-full-time-days-patchogue-ny/",
-    "posted_date": "2026-09-21",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "NYC",
-    "probability": "moderate",
-    "specialty": "Critical Care / ICU",
-    "is_top_specialty": false,
-    "is_outside_nyc": true,
-    "borough_tag": "Long Island (Outside City)",
-    "salary_range": "$144k \u2013 $176k/yr",
-    "salary_min_annual": 144394,
-    "shift": "Days",
-    "requirements": [
-      "ACLS",
-      "PALS",
-      "ATLS",
-      "BLS",
-      "Operating Room",
-      "Trauma",
-      "ICU / Critical Care",
-      "Inpatient"
-    ]
-  },
-  {
     "id": "9e20a7e0f2b4",
     "hospital": "NYU Langone Health",
     "title": "PA or NP - Outpatient - Internal Medicine - Murray Hill , Manhattan",
@@ -3283,32 +3141,6 @@
     "is_top_specialty": false,
     "is_outside_nyc": true,
     "borough_tag": "Long Island (Outside City)",
-    "salary_range": "$129k \u2013 $155k/yr",
-    "salary_min_annual": 128801,
-    "shift": "Days",
-    "requirements": [
-      "BLS",
-      "DEA",
-      "Inpatient",
-      "Outpatient / Clinic",
-      "On-Call"
-    ]
-  },
-  {
-    "id": "d6fae5357b95",
-    "hospital": "NYU Langone Hospital - Brooklyn",
-    "title": "Advanced Practice Provider Peds Nurse Practitioner - School Health 10 months - PS 188 and PS 503/506",
-    "location": "Brooklyn, NY",
-    "url": "https://jobs.nyulangone.org/job/24229485/advanced-practice-provider-peds-nurse-practitioner-school-health-10-months-ps-188-and-ps-503-506-brooklyn-ny/",
-    "posted_date": "2026-11-18",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "NYC",
-    "probability": "moderate",
-    "specialty": "Cardiology",
-    "is_top_specialty": false,
-    "is_outside_nyc": false,
-    "borough_tag": "Brooklyn",
     "salary_range": "$129k \u2013 $155k/yr",
     "salary_min_annual": 128801,
     "shift": "Days",
@@ -3927,6 +3759,26 @@
       "Inpatient",
       "Weekend / Holiday"
     ]
+  },
+  {
+    "id": "5f3a996c9b47",
+    "hospital": "Memorial Sloan Kettering (MSKCC)",
+    "title": "Advanced Practice Provider Oncology Fellowship, Hospice and Palliative Care",
+    "location": "New York, NY",
+    "url": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Advanced-Practice-Provider-Oncology-Fellowship--Hospice-and-Palliative-Care_104521-1",
+    "posted_date": "Posted Today",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "NYC",
+    "probability": "moderate",
+    "specialty": "Primary Care",
+    "is_top_specialty": false,
+    "is_outside_nyc": false,
+    "borough_tag": "Manhattan",
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Weekends",
+    "requirements": []
   },
   {
     "id": "e5f3d2c06337",
