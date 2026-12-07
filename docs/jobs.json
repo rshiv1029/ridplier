@@ -183,55 +183,6 @@
     ]
   },
   {
-    "id": "a2b035bac11e",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Trauma",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/92763/physician-asst-trauma-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2025-11-10",
-    "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
-    "hub": "MD",
-    "probability": "high",
-    "specialty": "Emergency Medicine (ER)",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "ACLS",
-      "ATLS",
-      "BLS",
-      "Inpatient",
-      "On-Call"
-    ]
-  },
-  {
-    "id": "6f0263094020",
-    "hospital": "Johns Hopkins Medicine (Johns Hopkins Bayview Medical Center)",
-    "title": "Physician Assistant Resident - Emergency Medicine",
-    "location": "Baltimore, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/104198/physician-assistant-resident-emergency-medicine-physician-assistant-us-md-baltimore-johns-hopkins-bayview-medical-center/",
-    "posted_date": "2026-11-09",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "MD",
-    "probability": "moderate",
-    "specialty": "Emergency Medicine (ER)",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": null,
-    "requirements": [
-      "Trauma",
-      "ICU / Critical Care"
-    ]
-  },
-  {
     "id": "11dd06a289aa",
     "hospital": "Suburban Hospital (Johns Hopkins)",
     "title": "NP or PA - Cardiothoracic Inpatient",
@@ -279,6 +230,57 @@
     ]
   },
   {
+    "id": "f351b677628c",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "NP or PA - Cardiothoracic Inpatient - Rotating shift",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/101549/aprn-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-08-20",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "MD",
+    "probability": "moderate",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "ICU / Critical Care",
+      "Inpatient"
+    ]
+  },
+  {
+    "id": "a2b035bac11e",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "Physician Assistant I - Trauma",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/92763/physician-asst-trauma-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2025-11-10",
+    "is_new_grad_friendly": true,
+    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "hub": "MD",
+    "probability": "high",
+    "specialty": "Emergency Medicine (ER)",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
+      "ACLS",
+      "ATLS",
+      "BLS",
+      "Inpatient",
+      "On-Call"
+    ]
+  },
+  {
     "id": "7376d89c4c7d",
     "hospital": "Sibley Memorial Hospital (Johns Hopkins)",
     "title": "Malignant Hematology Oncology Inpatient - Acute Care NP / PA",
@@ -303,28 +305,26 @@
     ]
   },
   {
-    "id": "f351b677628c",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "NP or PA - Cardiothoracic Inpatient - Rotating shift",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/101549/aprn-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-08-20",
+    "id": "6f0263094020",
+    "hospital": "Johns Hopkins Medicine (Johns Hopkins Bayview Medical Center)",
+    "title": "Physician Assistant Resident - Emergency Medicine",
+    "location": "Baltimore, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/104198/physician-assistant-resident-emergency-medicine-physician-assistant-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+    "posted_date": "2026-11-09",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "MD",
     "probability": "moderate",
-    "specialty": "Surgery",
+    "specialty": "Emergency Medicine (ER)",
     "is_top_specialty": true,
     "is_outside_nyc": false,
     "borough_tag": null,
     "salary_range": null,
     "salary_min_annual": null,
-    "shift": "Rotating",
+    "shift": null,
     "requirements": [
-      "ACLS",
-      "BLS",
-      "ICU / Critical Care",
-      "Inpatient"
+      "Trauma",
+      "ICU / Critical Care"
     ]
   },
   {
@@ -1671,30 +1671,6 @@
       "BLS",
       "ICU / Critical Care",
       "Lines / Airway"
-    ]
-  },
-  {
-    "id": "d7c06a19371b",
-    "hospital": "NewYork-Presbyterian (NYP)",
-    "title": "Physician Assistant - ICU - Nights\u00a0- Lower Manhattan Campus (Open to new grad & experienced PA's)",
-    "location": "NYP/Lower Manhattan Hospital",
-    "url": "https://nyp.wd1.myworkdayjobs.com/en-US/nypcareers/job/NYPLower-Manhattan-Hospital/Physician-Assistant---ICU---Nights---Lower-Manhattan-Campus--Open-to-new-grad---experienced-PA-s-_00889539",
-    "posted_date": "Posted 5 Days Ago",
-    "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'open to new grad'",
-    "hub": "NYC",
-    "probability": "high",
-    "specialty": "Critical Care / ICU",
-    "is_top_specialty": false,
-    "is_outside_nyc": false,
-    "borough_tag": "Manhattan",
-    "salary_range": "$161k \u2013 $210k/yr",
-    "salary_min_annual": 161000,
-    "shift": "Nights",
-    "requirements": [
-      "ICU / Critical Care",
-      "Inpatient",
-      "Weekend / Holiday"
     ]
   },
   {
@@ -4062,6 +4038,30 @@
     "requirements": [
       "BLS",
       "Inpatient"
+    ]
+  },
+  {
+    "id": "88de9b1f08bf",
+    "hospital": "Memorial Sloan Kettering (MSKCC)",
+    "title": "Advanced Practice Provider \u2013 Outpatient Gastroenterology, Hepatology, and Nutrition Service",
+    "location": "New York, NY",
+    "url": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Advanced-Practice-Provider---Outpatient-Gastroenterology--Hepatology--and-Nutrition-Service_104562-1",
+    "posted_date": "Posted Today",
+    "is_new_grad_friendly": true,
+    "match_reason": "2+ Years Preferred: 'minimum of two years'",
+    "hub": "NYC",
+    "probability": "lower",
+    "specialty": "Primary Care",
+    "is_top_specialty": false,
+    "is_outside_nyc": false,
+    "borough_tag": "Manhattan",
+    "salary_range": "$136k \u2013 $225k/yr",
+    "salary_min_annual": 136400,
+    "shift": "Days",
+    "requirements": [
+      "BLS",
+      "Inpatient",
+      "Outpatient / Clinic"
     ]
   },
   {
