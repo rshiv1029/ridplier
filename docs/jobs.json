@@ -157,12 +157,108 @@
     ]
   },
   {
-    "id": "7376d89c4c7d",
-    "hospital": "Sibley Memorial Hospital (Johns Hopkins)",
-    "title": "Malignant Hematology Oncology Inpatient - Acute Care NP / PA",
-    "location": "Washington, DC (MD Border)",
-    "url": "https://jobs.hopkinsmedicine.org/job/84275/app-oncology-breast-gyn-nursing-us-dc-washington-sibley-memorial-hospital/",
-    "posted_date": "2026-09-22",
+    "id": "a2b035bac11e",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "Physician Assistant I - Trauma",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/92763/physician-asst-trauma-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2025-11-10",
+    "is_new_grad_friendly": true,
+    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "hub": "MD",
+    "probability": "high",
+    "specialty": "Emergency Medicine (ER)",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
+      "ACLS",
+      "ATLS",
+      "BLS",
+      "Inpatient",
+      "On-Call"
+    ]
+  },
+  {
+    "id": "f351b677628c",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "NP or PA - Cardiothoracic Inpatient - Rotating shift",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/101549/aprn-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-08-20",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "MD",
+    "probability": "moderate",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "ICU / Critical Care",
+      "Inpatient"
+    ]
+  },
+  {
+    "id": "7afb2d572114",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "Physician Assistant I - Neurosurgery",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/96971/physician-assistant-neurosurgery-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-04-03",
+    "is_new_grad_friendly": true,
+    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "hub": "MD",
+    "probability": "high",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
+      "Inpatient",
+      "On-Call"
+    ]
+  },
+  {
+    "id": "990d757bdaa9",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "Physician Assistant I - Surgical",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/101276/physician-assistant-i-surgical-physician-assistant-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-09-16",
+    "is_new_grad_friendly": true,
+    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "hub": "MD",
+    "probability": "high",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
+      "Inpatient"
+    ]
+  },
+  {
+    "id": "6f0263094020",
+    "hospital": "Johns Hopkins Medicine (Johns Hopkins Bayview Medical Center)",
+    "title": "Physician Assistant Resident - Emergency Medicine",
+    "location": "Baltimore, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/104198/physician-assistant-resident-emergency-medicine-physician-assistant-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+    "posted_date": "2026-11-09",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "MD",
@@ -173,10 +269,34 @@
     "borough_tag": null,
     "salary_range": null,
     "salary_min_annual": null,
-    "shift": "Weekends",
+    "shift": null,
+    "requirements": [
+      "Trauma",
+      "ICU / Critical Care"
+    ]
+  },
+  {
+    "id": "11dd06a289aa",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "NP or PA - Cardiothoracic Inpatient",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/96455/np-or-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-08-12",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "MD",
+    "probability": "moderate",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
     "requirements": [
       "ACLS",
       "BLS",
+      "ICU / Critical Care",
       "Inpatient"
     ]
   },
@@ -207,12 +327,12 @@
     ]
   },
   {
-    "id": "6f0263094020",
-    "hospital": "Johns Hopkins Medicine (Johns Hopkins Bayview Medical Center)",
-    "title": "Physician Assistant Resident - Emergency Medicine",
-    "location": "Baltimore, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/104198/physician-assistant-resident-emergency-medicine-physician-assistant-us-md-baltimore-johns-hopkins-bayview-medical-center/",
-    "posted_date": "2026-11-09",
+    "id": "7376d89c4c7d",
+    "hospital": "Sibley Memorial Hospital (Johns Hopkins)",
+    "title": "Malignant Hematology Oncology Inpatient - Acute Care NP / PA",
+    "location": "Washington, DC (MD Border)",
+    "url": "https://jobs.hopkinsmedicine.org/job/84275/app-oncology-breast-gyn-nursing-us-dc-washington-sibley-memorial-hospital/",
+    "posted_date": "2026-09-22",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "MD",
@@ -223,131 +343,11 @@
     "borough_tag": null,
     "salary_range": null,
     "salary_min_annual": null,
-    "shift": null,
-    "requirements": [
-      "Trauma",
-      "ICU / Critical Care"
-    ]
-  },
-  {
-    "id": "a2b035bac11e",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Trauma",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/92763/physician-asst-trauma-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2025-11-10",
-    "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
-    "hub": "MD",
-    "probability": "high",
-    "specialty": "Emergency Medicine (ER)",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "ACLS",
-      "ATLS",
-      "BLS",
-      "Inpatient",
-      "On-Call"
-    ]
-  },
-  {
-    "id": "11dd06a289aa",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "NP or PA - Cardiothoracic Inpatient",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/96455/np-or-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-08-12",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "MD",
-    "probability": "moderate",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
+    "shift": "Weekends",
     "requirements": [
       "ACLS",
       "BLS",
-      "ICU / Critical Care",
       "Inpatient"
-    ]
-  },
-  {
-    "id": "f351b677628c",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "NP or PA - Cardiothoracic Inpatient - Rotating shift",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/101549/aprn-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-08-20",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "MD",
-    "probability": "moderate",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "ACLS",
-      "BLS",
-      "ICU / Critical Care",
-      "Inpatient"
-    ]
-  },
-  {
-    "id": "990d757bdaa9",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Surgical",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/101276/physician-assistant-i-surgical-physician-assistant-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-09-16",
-    "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
-    "hub": "MD",
-    "probability": "high",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "Inpatient"
-    ]
-  },
-  {
-    "id": "7afb2d572114",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Neurosurgery",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/96971/physician-assistant-neurosurgery-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-04-03",
-    "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
-    "hub": "MD",
-    "probability": "high",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "Inpatient",
-      "On-Call"
     ]
   },
   {
@@ -517,28 +517,6 @@
     "requirements": []
   },
   {
-    "id": "31b24933d662",
-    "hospital": "Inova Alexandria Hospital (VA)",
-    "title": "Outpatient Neurosurgery APP (NP/PA)",
-    "location": "Alexandria, VA",
-    "url": "https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/690264",
-    "posted_date": "2026-09-17",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "VA",
-    "probability": "moderate",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": null,
-    "requirements": [
-      "Outpatient / Clinic"
-    ]
-  },
-  {
     "id": "204a998da692",
     "hospital": "Inova Health System",
     "title": "ICAR- Acute Care APP (NP/PA)",
@@ -557,28 +535,6 @@
     "salary_min_annual": null,
     "shift": null,
     "requirements": []
-  },
-  {
-    "id": "d1aa02f0d1c7",
-    "hospital": "Inova Health System",
-    "title": "Inpatient Heart Failure/Transplant Advanced Practice Provider (NP/PA)",
-    "location": "Falls Church, VA",
-    "url": "https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/688661",
-    "posted_date": "2026-08-28",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "VA",
-    "probability": "moderate",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": null,
-    "requirements": [
-      "Inpatient"
-    ]
   },
   {
     "id": "8062b8d2c7fb",
@@ -795,31 +751,6 @@
     "requirements": [
       "ACLS",
       "BLS",
-      "Inpatient"
-    ]
-  },
-  {
-    "id": "21a4c0583564",
-    "hospital": "NewYork-Presbyterian (NYP)",
-    "title": "Physician Assistant - Inpatient Medicine Hospitalist Service | Full-Time, Days",
-    "location": "NYP/Brooklyn Methodist Hospital",
-    "url": "https://nyp.wd1.myworkdayjobs.com/en-US/nypcareers/job/NYPBrooklyn-Methodist-Hospital/Physician-Assistant---Inpatient-Medicine-Hospitalist-Service---Full-Time--Days_00890642-1",
-    "posted_date": "Posted 26 Days Ago",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "NYC",
-    "probability": "moderate",
-    "specialty": "Internal Medicine",
-    "is_top_specialty": false,
-    "is_outside_nyc": false,
-    "borough_tag": "Brooklyn",
-    "salary_range": "$73.11 \u2013 $97.64/hr",
-    "salary_min_annual": 152069,
-    "shift": "Days",
-    "requirements": [
-      "ACLS",
-      "BLS",
-      "NYS Infection Control",
       "Inpatient"
     ]
   },
@@ -1923,32 +1854,6 @@
     ]
   },
   {
-    "id": "a90fbeca055a",
-    "hospital": "NYU Langone Health",
-    "title": "Acute Care NP or PA - Acute Rehabilitation - Manhattan 10.5 hr days",
-    "location": "New York, NY",
-    "url": "https://jobs.nyulangone.org/job/24268650/acute-care-np-or-pa-acute-rehabilitation-manhattan-10-5-hr-days-new-york-ny/",
-    "posted_date": "2026-11-30",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "NYC",
-    "probability": "moderate",
-    "specialty": "Cardiology",
-    "is_top_specialty": false,
-    "is_outside_nyc": false,
-    "borough_tag": "Manhattan",
-    "salary_range": "$152k \u2013 $182k/yr",
-    "salary_min_annual": 151531,
-    "shift": "Rotating",
-    "requirements": [
-      "ACLS",
-      "PALS",
-      "BLS",
-      "Inpatient",
-      "Outpatient / Clinic"
-    ]
-  },
-  {
     "id": "4494c00b068e",
     "hospital": "NYU Langone Hospital - Brooklyn",
     "title": "Family NP or PA - Vascular - Brooklyn (multiple sites) - 8hr Days",
@@ -2682,31 +2587,6 @@
     ]
   },
   {
-    "id": "b455897a3d1d",
-    "hospital": "Memorial Sloan Kettering (MSKCC)",
-    "title": "Advanced Practice Provider| Plastics & Reconstructive Surgery",
-    "location": "New York, NY",
-    "url": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Advanced-Practice-Provider--Plastics---Reconstructive-Surgery_105190-1",
-    "posted_date": "Posted 4 Days Ago",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "NYC",
-    "probability": "moderate",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": "Manhattan",
-    "salary_range": "$156k \u2013 $197k/yr",
-    "salary_min_annual": 155500,
-    "shift": null,
-    "requirements": [
-      "BLS",
-      "Operating Room",
-      "Inpatient",
-      "Laceration / Suturing"
-    ]
-  },
-  {
     "id": "4cc5d57ea305",
     "hospital": "Memorial Sloan Kettering (MSKCC)",
     "title": "Advanced Practice Provider | Head & Neck Surgery \u2013 Operating Room",
@@ -2773,30 +2653,6 @@
       "ACLS",
       "BLS",
       "ICU / Critical Care"
-    ]
-  },
-  {
-    "id": "e5f3d2c06337",
-    "hospital": "Memorial Sloan Kettering (MSKCC)",
-    "title": "Advanced Practice Provider | Head & Neck, Melanoma, & Sarcoma Service Float - Inpatient Medicine Team",
-    "location": "New York, NY",
-    "url": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Advanced-Practice-Provider---Head---Neck--Melanoma----Sarcoma-Service-Float---Inpatient-Medicine-Team_103738-1",
-    "posted_date": "Posted 26 Days Ago",
-    "is_new_grad_friendly": true,
-    "match_reason": "2+ Years Preferred: 'minimum of 2 years'",
-    "hub": "NYC",
-    "probability": "lower",
-    "specialty": "ENT / Head & Neck",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": "Manhattan",
-    "salary_range": "$156k \u2013 $197k/yr",
-    "salary_min_annual": 155500,
-    "shift": null,
-    "requirements": [
-      "BLS",
-      "ICU / Critical Care",
-      "Inpatient"
     ]
   },
   {
@@ -2987,6 +2843,31 @@
       "BLS",
       "NYS Infection Control",
       "Inpatient"
+    ]
+  },
+  {
+    "id": "d9eced400103",
+    "hospital": "Hospital for Special Surgery (HSS)",
+    "title": "Foot & Ankle Advanced Practice Provider (APP)",
+    "location": "New York, NY",
+    "url": "https://hss.wd1.myworkdayjobs.com/en-US/HSS_Careers/job/New-York-NY/Foot---Ankle-Advanced-Practice-Provider--APP-_JR2026-106734",
+    "posted_date": "Posted Today",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "NYC",
+    "probability": "moderate",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": "Manhattan",
+    "salary_range": "$163k \u2013 $180k/yr",
+    "salary_min_annual": 162905,
+    "shift": null,
+    "requirements": [
+      "BLS",
+      "NYS Infection Control",
+      "Outpatient / Clinic",
+      "Splinting / Casting"
     ]
   },
   {
