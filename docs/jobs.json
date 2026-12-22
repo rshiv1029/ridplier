@@ -157,6 +157,54 @@
     ]
   },
   {
+    "id": "11dd06a289aa",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "NP or PA - Cardiothoracic Inpatient",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/96455/np-or-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-08-12",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "MD",
+    "probability": "moderate",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "ICU / Critical Care",
+      "Inpatient"
+    ]
+  },
+  {
+    "id": "7afb2d572114",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "Physician Assistant I - Neurosurgery",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/96971/physician-assistant-neurosurgery-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-04-03",
+    "is_new_grad_friendly": true,
+    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "hub": "MD",
+    "probability": "high",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
+      "Inpatient",
+      "On-Call"
+    ]
+  },
+  {
     "id": "7376d89c4c7d",
     "hospital": "Sibley Memorial Hospital (Johns Hopkins)",
     "title": "Malignant Hematology Oncology Inpatient - Acute Care NP / PA",
@@ -177,6 +225,28 @@
     "requirements": [
       "ACLS",
       "BLS",
+      "Inpatient"
+    ]
+  },
+  {
+    "id": "990d757bdaa9",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "Physician Assistant I - Surgical",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/101276/physician-assistant-i-surgical-physician-assistant-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-09-16",
+    "is_new_grad_friendly": true,
+    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "hub": "MD",
+    "probability": "high",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
       "Inpatient"
     ]
   },
@@ -232,54 +302,6 @@
     ]
   },
   {
-    "id": "517dd67c9973",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "NP or PA - Cardiothoracic Inpatient - Nocturnist",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/103265/physician-assistant-i-splty-card-or-cardiothoracic-inpatient-physician-assistant-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-10-13",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "MD",
-    "probability": "moderate",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Nights",
-    "requirements": [
-      "ACLS",
-      "BLS",
-      "ICU / Critical Care",
-      "Inpatient",
-      "On-Call"
-    ]
-  },
-  {
-    "id": "990d757bdaa9",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Surgical",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/101276/physician-assistant-i-surgical-physician-assistant-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-09-16",
-    "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
-    "hub": "MD",
-    "probability": "high",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "Inpatient"
-    ]
-  },
-  {
     "id": "6f0263094020",
     "hospital": "Johns Hopkins Medicine (Johns Hopkins Bayview Medical Center)",
     "title": "Physician Assistant Resident - Emergency Medicine",
@@ -303,35 +325,12 @@
     ]
   },
   {
-    "id": "7afb2d572114",
+    "id": "517dd67c9973",
     "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Neurosurgery",
+    "title": "NP or PA - Cardiothoracic Inpatient - Nocturnist",
     "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/96971/physician-assistant-neurosurgery-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-04-03",
-    "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
-    "hub": "MD",
-    "probability": "high",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "Inpatient",
-      "On-Call"
-    ]
-  },
-  {
-    "id": "11dd06a289aa",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "NP or PA - Cardiothoracic Inpatient",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/96455/np-or-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-08-12",
+    "url": "https://jobs.hopkinsmedicine.org/job/103265/physician-assistant-i-splty-card-or-cardiothoracic-inpatient-physician-assistant-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-10-13",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "MD",
@@ -342,12 +341,13 @@
     "borough_tag": null,
     "salary_range": null,
     "salary_min_annual": null,
-    "shift": "Rotating",
+    "shift": "Nights",
     "requirements": [
       "ACLS",
       "BLS",
       "ICU / Critical Care",
-      "Inpatient"
+      "Inpatient",
+      "On-Call"
     ]
   },
   {
@@ -433,6 +433,26 @@
     "requirements": []
   },
   {
+    "id": "b8898d31021f",
+    "hospital": "Inova Fairfax Hospital (VA)",
+    "title": "Orthopedic Trauma APP (NP/PA)",
+    "location": "Fairfax, VA",
+    "url": "https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/695011",
+    "posted_date": "2026-12-22",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "VA",
+    "probability": "moderate",
+    "specialty": "Emergency Medicine (ER)",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Days",
+    "requirements": []
+  },
+  {
     "id": "df2126bcc461",
     "hospital": "Inova Health System",
     "title": "Inova Cares for Women- Advanced Practice Provider (Nurse Practitioner/Physician Assistant)- Falls Church",
@@ -475,6 +495,26 @@
     "requirements": [
       "Operating Room"
     ]
+  },
+  {
+    "id": "d21e7da3f93e",
+    "hospital": "Inova Fairfax Hospital (VA)",
+    "title": "Pediatric Pulmonology Advanced Practice Provider (NP/PA)",
+    "location": "Fairfax, VA",
+    "url": "https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/687970",
+    "posted_date": "2026-12-22",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "VA",
+    "probability": "moderate",
+    "specialty": "General / Inpatient",
+    "is_top_specialty": false,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": null,
+    "requirements": []
   },
   {
     "id": "412d84faf475",
@@ -1206,6 +1246,32 @@
     ]
   },
   {
+    "id": "446c4a607b2e",
+    "hospital": "NYU Langone Hospital - Long Island (Suburbs)",
+    "title": "Physician Assistant, Surgical Services Hospital",
+    "location": "Mineola, NY",
+    "url": "https://jobs.nyulangone.org/job/24341432/physician-assistant-surgical-services-hospital-mineola-ny/",
+    "posted_date": "2026-12-22",
+    "is_new_grad_friendly": true,
+    "match_reason": "2+ Years Preferred: 'experience is preferred'",
+    "hub": "NYC",
+    "probability": "lower",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": true,
+    "borough_tag": "Long Island (Outside City)",
+    "salary_range": "$156k \u2013 $186k/yr",
+    "salary_min_annual": 155886,
+    "shift": "Rotating",
+    "requirements": [
+      "ACLS",
+      "PALS",
+      "BLS",
+      "Inpatient",
+      "Outpatient / Clinic"
+    ]
+  },
+  {
     "id": "559eab1e5d95",
     "hospital": "NYU Langone Health",
     "title": "Physician Assistant - Cardiac EP Lab",
@@ -1698,6 +1764,61 @@
     ]
   },
   {
+    "id": "a645cbab1065",
+    "hospital": "NYU Langone Health",
+    "title": "Nurse Practitioner or Physician Assistant - ICU Nights- Full Time",
+    "location": "Patchogue, NY",
+    "url": "https://jobs.nyulangone.org/job/24341411/nurse-practitioner-or-physician-assistant-icu-nights-full-time-patchogue-ny/",
+    "posted_date": "2026-12-22",
+    "is_new_grad_friendly": true,
+    "match_reason": "1 Year Preferred: '1 year of experience'",
+    "hub": "NYC",
+    "probability": "moderate",
+    "specialty": "Critical Care / ICU",
+    "is_top_specialty": false,
+    "is_outside_nyc": true,
+    "borough_tag": "Long Island (Outside City)",
+    "salary_range": "$144k \u2013 $176k/yr",
+    "salary_min_annual": 144394,
+    "shift": "Nights",
+    "requirements": [
+      "ACLS",
+      "PALS",
+      "ATLS",
+      "BLS",
+      "First-Assist",
+      "Operating Room",
+      "Trauma",
+      "ICU / Critical Care"
+    ]
+  },
+  {
+    "id": "ecad8b37f4f2",
+    "hospital": "NYU Langone Health",
+    "title": "Nurse Practitioner or Physician Assistant - Hepatology - Manhattan - 8hr Days *1+ yr of GI exp req",
+    "location": "New York, NY",
+    "url": "https://jobs.nyulangone.org/job/24341428/nurse-practitioner-or-physician-assistant-hepatology-manhattan-8hr-days-1-yr-of-gi-exp-req-new-york-ny/",
+    "posted_date": "2026-12-22",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "NYC",
+    "probability": "moderate",
+    "specialty": "Cardiology",
+    "is_top_specialty": false,
+    "is_outside_nyc": false,
+    "borough_tag": "Manhattan",
+    "salary_range": "$159k \u2013 $190k/yr",
+    "salary_min_annual": 159107,
+    "shift": "Days",
+    "requirements": [
+      "ACLS",
+      "PALS",
+      "BLS",
+      "Inpatient",
+      "Outpatient / Clinic"
+    ]
+  },
+  {
     "id": "006b8ef63a98",
     "hospital": "NYU Langone Health",
     "title": "Nurse Practitioner or Physician Assistant - Endourology & Male Sexual Health - Manhattan - 10hr Days *Urology experience strongly preferred",
@@ -1741,6 +1862,32 @@
     "salary_range": "$152k \u2013 $182k/yr",
     "salary_min_annual": 151531,
     "shift": "Rotating",
+    "requirements": [
+      "ACLS",
+      "PALS",
+      "BLS",
+      "Inpatient",
+      "Outpatient / Clinic"
+    ]
+  },
+  {
+    "id": "488868e5b0c9",
+    "hospital": "NYU Langone Health",
+    "title": "Nurse Practitioner or Physician Assistant - GI - Manhattan - 8 or 10 hr Days *3+ yrs GI exp required",
+    "location": "New York, NY",
+    "url": "https://jobs.nyulangone.org/job/24341427/nurse-practitioner-or-physician-assistant-gi-manhattan-8-or-10-hr-days-3-yrs-gi-exp-required-new-york-ny/",
+    "posted_date": "2026-12-22",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "NYC",
+    "probability": "moderate",
+    "specialty": "Cardiology",
+    "is_top_specialty": false,
+    "is_outside_nyc": false,
+    "borough_tag": "Manhattan",
+    "salary_range": "$159k \u2013 $190k/yr",
+    "salary_min_annual": 159107,
+    "shift": "Days",
     "requirements": [
       "ACLS",
       "PALS",
@@ -2261,32 +2408,6 @@
     "shift": null,
     "requirements": [
       "Operating Room",
-      "Inpatient",
-      "Outpatient / Clinic"
-    ]
-  },
-  {
-    "id": "6b30f90b6a24",
-    "hospital": "NYC Health + Hospitals (NYC Health + Hospitals - North Central Bronx)",
-    "title": "Physician Assistant - OB/GYN",
-    "location": "New York City (Bronx), NY",
-    "url": "https://www.pagny.org/careers/physician-assistant-ob-gyn-8",
-    "posted_date": "Mar 30, 2026",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "NYC",
-    "probability": "moderate",
-    "specialty": "Obstetrics & Gynecology",
-    "is_top_specialty": false,
-    "is_outside_nyc": false,
-    "borough_tag": "Bronx",
-    "salary_range": "$131k \u2013 $175k/yr",
-    "salary_min_annual": 131127,
-    "shift": "Rotating",
-    "requirements": [
-      "ACLS",
-      "BLS",
-      "Trauma",
       "Inpatient",
       "Outpatient / Clinic"
     ]
