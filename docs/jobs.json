@@ -1,5 +1,31 @@
 [
   {
+    "id": "8b9760580427",
+    "hospital": "Adventist HealthCare (Shady Grove / White Oak)",
+    "title": "Physician Assistant (PA), Evening Shift, Neurosurgery",
+    "location": "Rockville, MD",
+    "url": "https://adventisthealthcare.wd1.myworkdayjobs.com/en-US/AdventistHealthCareCareers/job/Rockville-MD/Physician-Assistant--PA---Day-or-Evening-Shift--Neurosurgery_R-043348",
+    "posted_date": "Posted Today",
+    "is_new_grad_friendly": true,
+    "match_reason": "1 Year Preferred: 'minimum of one year'",
+    "hub": "MD",
+    "probability": "moderate",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Evenings / Swing",
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "Inpatient",
+      "Laceration / Suturing",
+      "On-Call"
+    ]
+  },
+  {
     "id": "006944dc7691",
     "hospital": "Adventist HealthCare (Shady Grove / White Oak)",
     "title": "Physician Assistant (PA), Day Shift, Obstetrics",
@@ -131,43 +157,17 @@
     ]
   },
   {
-    "id": "8b9760580427",
-    "hospital": "Adventist HealthCare (Shady Grove / White Oak)",
-    "title": "Physician Assistant (PA), Day or Evening Shift, Neurosurgery",
-    "location": "Rockville, MD",
-    "url": "https://adventisthealthcare.wd1.myworkdayjobs.com/en-US/AdventistHealthCareCareers/job/Rockville-MD/Physician-Assistant--PA---Day-or-Evening-Shift--Neurosurgery_R-043348",
-    "posted_date": "Posted 28 Days Ago",
-    "is_new_grad_friendly": true,
-    "match_reason": "1 Year Preferred: 'minimum of one year'",
-    "hub": "MD",
-    "probability": "moderate",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Evenings / Swing",
-    "requirements": [
-      "ACLS",
-      "BLS",
-      "Inpatient",
-      "Laceration / Suturing",
-      "On-Call"
-    ]
-  },
-  {
-    "id": "a2b035bac11e",
+    "id": "990d757bdaa9",
     "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Trauma",
+    "title": "Physician Assistant I - Surgical",
     "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/92763/physician-asst-trauma-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2025-11-10",
+    "url": "https://jobs.hopkinsmedicine.org/job/101276/physician-assistant-i-surgical-physician-assistant-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-09-16",
     "is_new_grad_friendly": true,
     "match_reason": "New Grad Welcome: 'physician assistant i'",
     "hub": "MD",
     "probability": "high",
-    "specialty": "Emergency Medicine (ER)",
+    "specialty": "Surgery",
     "is_top_specialty": true,
     "is_outside_nyc": false,
     "borough_tag": null,
@@ -175,11 +175,7 @@
     "salary_min_annual": null,
     "shift": "Rotating",
     "requirements": [
-      "ACLS",
-      "ATLS",
-      "BLS",
-      "Inpatient",
-      "On-Call"
+      "Inpatient"
     ]
   },
   {
@@ -206,25 +202,50 @@
     ]
   },
   {
-    "id": "990d757bdaa9",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Surgical",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/101276/physician-assistant-i-surgical-physician-assistant-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-09-16",
+    "id": "7376d89c4c7d",
+    "hospital": "Sibley Memorial Hospital (Johns Hopkins)",
+    "title": "Malignant Hematology Oncology Inpatient - Acute Care NP / PA",
+    "location": "Washington, DC (MD Border)",
+    "url": "https://jobs.hopkinsmedicine.org/job/84275/app-oncology-breast-gyn-nursing-us-dc-washington-sibley-memorial-hospital/",
+    "posted_date": "2026-09-22",
     "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "MD",
-    "probability": "high",
-    "specialty": "Surgery",
+    "probability": "moderate",
+    "specialty": "Emergency Medicine (ER)",
     "is_top_specialty": true,
     "is_outside_nyc": false,
     "borough_tag": null,
     "salary_range": null,
     "salary_min_annual": null,
-    "shift": "Rotating",
+    "shift": "Weekends",
     "requirements": [
+      "ACLS",
+      "BLS",
       "Inpatient"
+    ]
+  },
+  {
+    "id": "6f0263094020",
+    "hospital": "Johns Hopkins Medicine (Johns Hopkins Bayview Medical Center)",
+    "title": "Physician Assistant Resident - Emergency Medicine",
+    "location": "Baltimore, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/104198/physician-assistant-resident-emergency-medicine-physician-assistant-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+    "posted_date": "2026-11-09",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "MD",
+    "probability": "moderate",
+    "specialty": "Emergency Medicine (ER)",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": null,
+    "requirements": [
+      "Trauma",
+      "ICU / Critical Care"
     ]
   },
   {
@@ -279,29 +300,6 @@
     ]
   },
   {
-    "id": "6f0263094020",
-    "hospital": "Johns Hopkins Medicine (Johns Hopkins Bayview Medical Center)",
-    "title": "Physician Assistant Resident - Emergency Medicine",
-    "location": "Baltimore, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/104198/physician-assistant-resident-emergency-medicine-physician-assistant-us-md-baltimore-johns-hopkins-bayview-medical-center/",
-    "posted_date": "2026-11-09",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "MD",
-    "probability": "moderate",
-    "specialty": "Emergency Medicine (ER)",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": null,
-    "requirements": [
-      "Trauma",
-      "ICU / Critical Care"
-    ]
-  },
-  {
     "id": "f351b677628c",
     "hospital": "Suburban Hospital (Johns Hopkins)",
     "title": "NP or PA - Cardiothoracic Inpatient - Rotating shift",
@@ -327,27 +325,29 @@
     ]
   },
   {
-    "id": "7376d89c4c7d",
-    "hospital": "Sibley Memorial Hospital (Johns Hopkins)",
-    "title": "Malignant Hematology Oncology Inpatient - Acute Care NP / PA",
-    "location": "Washington, DC (MD Border)",
-    "url": "https://jobs.hopkinsmedicine.org/job/84275/app-oncology-breast-gyn-nursing-us-dc-washington-sibley-memorial-hospital/",
-    "posted_date": "2026-09-22",
+    "id": "a2b035bac11e",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "Physician Assistant I - Trauma",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/92763/physician-asst-trauma-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2025-11-10",
     "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "match_reason": "New Grad Welcome: 'physician assistant i'",
     "hub": "MD",
-    "probability": "moderate",
+    "probability": "high",
     "specialty": "Emergency Medicine (ER)",
     "is_top_specialty": true,
     "is_outside_nyc": false,
     "borough_tag": null,
     "salary_range": null,
     "salary_min_annual": null,
-    "shift": "Weekends",
+    "shift": "Rotating",
     "requirements": [
       "ACLS",
+      "ATLS",
       "BLS",
-      "Inpatient"
+      "Inpatient",
+      "On-Call"
     ]
   },
   {
@@ -2707,6 +2707,29 @@
     ]
   },
   {
+    "id": "ba69ab26705e",
+    "hospital": "Memorial Sloan Kettering (MSKCC)",
+    "title": "Advanced Practice Provider | Solid Tumor GI Service \u2013 53rd Street (Outpatient)",
+    "location": "New York, NY",
+    "url": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Advanced-Practice-Provider---Solid-Tumor-GI-Service---53rd-Street--Outpatient-_104273-1",
+    "posted_date": "Posted Today",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "NYC",
+    "probability": "moderate",
+    "specialty": "Primary Care",
+    "is_top_specialty": false,
+    "is_outside_nyc": false,
+    "borough_tag": "Manhattan",
+    "salary_range": "$156k \u2013 $197k/yr",
+    "salary_min_annual": 155500,
+    "shift": "Days",
+    "requirements": [
+      "BLS",
+      "Outpatient / Clinic"
+    ]
+  },
+  {
     "id": "5f3a996c9b47",
     "hospital": "Memorial Sloan Kettering (MSKCC)",
     "title": "Advanced Practice Provider Oncology Fellowship, Hospice and Palliative Care",
@@ -2748,32 +2771,6 @@
       "ACLS",
       "BLS",
       "ICU / Critical Care"
-    ]
-  },
-  {
-    "id": "5a5f82b7fe57",
-    "hospital": "Hospital for Special Surgery (HSS)",
-    "title": "Physician Assistant - Dr. Parks",
-    "location": "Manhattan, NY (HSS Main Campus)",
-    "url": "https://hss.wd1.myworkdayjobs.com/en-US/HSS_Careers/job/HSS-Kellen-Tower/Physician-Assistant---Dr-Parks_JR2026-106810",
-    "posted_date": "Posted 30+ Days Ago",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "NYC",
-    "probability": "moderate",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": "Manhattan",
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": null,
-    "requirements": [
-      "ACLS",
-      "NYS Infection Control",
-      "Operating Room",
-      "Inpatient",
-      "Outpatient / Clinic"
     ]
   },
   {
@@ -2921,7 +2918,7 @@
     "title": "APP- Overnights",
     "location": "New York, NY",
     "url": "https://hss.wd1.myworkdayjobs.com/en-US/HSS_Careers/job/New-York-NY/Physician-Assistant--Overnights_JR2025-103014",
-    "posted_date": "Posted 22 Days Ago",
+    "posted_date": "Posted Today",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
@@ -3104,29 +3101,6 @@
       "Operating Room",
       "Outpatient / Clinic",
       "Lines / Airway"
-    ]
-  },
-  {
-    "id": "8032e1109401",
-    "hospital": "Montefiore Health System",
-    "title": "Surgical Physician Assistant",
-    "location": "Bronx, NY (Hutchinson Campus)",
-    "url": "https://montefiore.wd12.myworkdayjobs.com/en-US/MMC/job/1250-Waters-Place/Surgical-Physician-Assistant_JR232823-2",
-    "posted_date": "Posted 30+ Days Ago",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "NYC",
-    "probability": "moderate",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": "Bronx",
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Days",
-    "requirements": [
-      "BLS",
-      "Inpatient"
     ]
   },
   {
