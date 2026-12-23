@@ -182,16 +182,16 @@
     ]
   },
   {
-    "id": "7afb2d572114",
+    "id": "f351b677628c",
     "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Neurosurgery",
+    "title": "NP or PA - Cardiothoracic Inpatient - Rotating shift",
     "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/96971/physician-assistant-neurosurgery-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-04-03",
+    "url": "https://jobs.hopkinsmedicine.org/job/101549/aprn-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-08-20",
     "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "MD",
-    "probability": "high",
+    "probability": "moderate",
     "specialty": "Surgery",
     "is_top_specialty": true,
     "is_outside_nyc": false,
@@ -200,8 +200,10 @@
     "salary_min_annual": null,
     "shift": "Rotating",
     "requirements": [
-      "Inpatient",
-      "On-Call"
+      "ACLS",
+      "BLS",
+      "ICU / Critical Care",
+      "Inpatient"
     ]
   },
   {
@@ -229,6 +231,32 @@
     ]
   },
   {
+    "id": "517dd67c9973",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "NP or PA - Cardiothoracic Inpatient - Nocturnist",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/103265/physician-assistant-i-splty-card-or-cardiothoracic-inpatient-physician-assistant-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-10-13",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "MD",
+    "probability": "moderate",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Nights",
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "ICU / Critical Care",
+      "Inpatient",
+      "On-Call"
+    ]
+  },
+  {
     "id": "990d757bdaa9",
     "hospital": "Suburban Hospital (Johns Hopkins)",
     "title": "Physician Assistant I - Surgical",
@@ -247,31 +275,6 @@
     "salary_min_annual": null,
     "shift": "Rotating",
     "requirements": [
-      "Inpatient"
-    ]
-  },
-  {
-    "id": "f351b677628c",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "NP or PA - Cardiothoracic Inpatient - Rotating shift",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/101549/aprn-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-08-20",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "MD",
-    "probability": "moderate",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "ACLS",
-      "BLS",
-      "ICU / Critical Care",
       "Inpatient"
     ]
   },
@@ -325,27 +328,24 @@
     ]
   },
   {
-    "id": "517dd67c9973",
+    "id": "7afb2d572114",
     "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "NP or PA - Cardiothoracic Inpatient - Nocturnist",
+    "title": "Physician Assistant I - Neurosurgery",
     "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/103265/physician-assistant-i-splty-card-or-cardiothoracic-inpatient-physician-assistant-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-10-13",
+    "url": "https://jobs.hopkinsmedicine.org/job/96971/physician-assistant-neurosurgery-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-04-03",
     "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "match_reason": "New Grad Welcome: 'physician assistant i'",
     "hub": "MD",
-    "probability": "moderate",
+    "probability": "high",
     "specialty": "Surgery",
     "is_top_specialty": true,
     "is_outside_nyc": false,
     "borough_tag": null,
     "salary_range": null,
     "salary_min_annual": null,
-    "shift": "Nights",
+    "shift": "Rotating",
     "requirements": [
-      "ACLS",
-      "BLS",
-      "ICU / Critical Care",
       "Inpatient",
       "On-Call"
     ]
