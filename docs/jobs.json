@@ -157,75 +157,6 @@
     ]
   },
   {
-    "id": "990d757bdaa9",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Surgical",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/101276/physician-assistant-i-surgical-physician-assistant-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-09-16",
-    "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
-    "hub": "MD",
-    "probability": "high",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "Inpatient"
-    ]
-  },
-  {
-    "id": "7afb2d572114",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Neurosurgery",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/96971/physician-assistant-neurosurgery-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-04-03",
-    "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
-    "hub": "MD",
-    "probability": "high",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "Inpatient",
-      "On-Call"
-    ]
-  },
-  {
-    "id": "7376d89c4c7d",
-    "hospital": "Sibley Memorial Hospital (Johns Hopkins)",
-    "title": "Malignant Hematology Oncology Inpatient - Acute Care NP / PA",
-    "location": "Washington, DC (MD Border)",
-    "url": "https://jobs.hopkinsmedicine.org/job/84275/app-oncology-breast-gyn-nursing-us-dc-washington-sibley-memorial-hospital/",
-    "posted_date": "2026-09-22",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "MD",
-    "probability": "moderate",
-    "specialty": "Emergency Medicine (ER)",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Weekends",
-    "requirements": [
-      "ACLS",
-      "BLS",
-      "Inpatient"
-    ]
-  },
-  {
     "id": "6f0263094020",
     "hospital": "Johns Hopkins Medicine (Johns Hopkins Bayview Medical Center)",
     "title": "Physician Assistant Resident - Emergency Medicine",
@@ -246,6 +177,54 @@
     "requirements": [
       "Trauma",
       "ICU / Critical Care"
+    ]
+  },
+  {
+    "id": "a2b035bac11e",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "Physician Assistant I - Trauma",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/92763/physician-asst-trauma-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2025-11-10",
+    "is_new_grad_friendly": true,
+    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "hub": "MD",
+    "probability": "high",
+    "specialty": "Emergency Medicine (ER)",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
+      "ACLS",
+      "ATLS",
+      "BLS",
+      "Inpatient",
+      "On-Call"
+    ]
+  },
+  {
+    "id": "990d757bdaa9",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "Physician Assistant I - Surgical",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/101276/physician-assistant-i-surgical-physician-assistant-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-09-16",
+    "is_new_grad_friendly": true,
+    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "hub": "MD",
+    "probability": "high",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
+      "Inpatient"
     ]
   },
   {
@@ -300,6 +279,29 @@
     ]
   },
   {
+    "id": "7afb2d572114",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "Physician Assistant I - Neurosurgery",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/96971/physician-assistant-neurosurgery-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-04-03",
+    "is_new_grad_friendly": true,
+    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "hub": "MD",
+    "probability": "high",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
+      "Inpatient",
+      "On-Call"
+    ]
+  },
+  {
     "id": "f351b677628c",
     "hospital": "Suburban Hospital (Johns Hopkins)",
     "title": "NP or PA - Cardiothoracic Inpatient - Rotating shift",
@@ -325,29 +327,27 @@
     ]
   },
   {
-    "id": "a2b035bac11e",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Trauma",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/92763/physician-asst-trauma-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2025-11-10",
+    "id": "7376d89c4c7d",
+    "hospital": "Sibley Memorial Hospital (Johns Hopkins)",
+    "title": "Malignant Hematology Oncology Inpatient - Acute Care NP / PA",
+    "location": "Washington, DC (MD Border)",
+    "url": "https://jobs.hopkinsmedicine.org/job/84275/app-oncology-breast-gyn-nursing-us-dc-washington-sibley-memorial-hospital/",
+    "posted_date": "2026-09-22",
     "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "MD",
-    "probability": "high",
+    "probability": "moderate",
     "specialty": "Emergency Medicine (ER)",
     "is_top_specialty": true,
     "is_outside_nyc": false,
     "borough_tag": null,
     "salary_range": null,
     "salary_min_annual": null,
-    "shift": "Rotating",
+    "shift": "Weekends",
     "requirements": [
       "ACLS",
-      "ATLS",
       "BLS",
-      "Inpatient",
-      "On-Call"
+      "Inpatient"
     ]
   },
   {
@@ -413,26 +413,6 @@
     "requirements": []
   },
   {
-    "id": "7f0e50fafd89",
-    "hospital": "Inova Fairfax Hospital (VA)",
-    "title": "Pre-Procedural Evaluations Advanced Practice Provider (NP/PA)",
-    "location": "Fairfax, VA",
-    "url": "https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/680155",
-    "posted_date": "2026-12-16",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "VA",
-    "probability": "moderate",
-    "specialty": "General / Inpatient",
-    "is_top_specialty": false,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": null,
-    "requirements": []
-  },
-  {
     "id": "b8898d31021f",
     "hospital": "Inova Fairfax Hospital (VA)",
     "title": "Orthopedic Trauma APP (NP/PA)",
@@ -495,6 +475,26 @@
     "requirements": [
       "Operating Room"
     ]
+  },
+  {
+    "id": "7f0e50fafd89",
+    "hospital": "Inova Fairfax Hospital (VA)",
+    "title": "Pre-Procedural Evaluations Advanced Practice Provider (NP/PA)",
+    "location": "Fairfax, VA",
+    "url": "https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/680155",
+    "posted_date": "2026-12-16",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "VA",
+    "probability": "moderate",
+    "specialty": "General / Inpatient",
+    "is_top_specialty": false,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": null,
+    "requirements": []
   },
   {
     "id": "d21e7da3f93e",
@@ -644,26 +644,6 @@
     ]
   },
   {
-    "id": "cb65da7ea6e0",
-    "hospital": "Inova Fairfax Hospital (VA)",
-    "title": "Gynecologic Oncology, Specialty Advanced Practice Provider (NP/PA)",
-    "location": "Fairfax, VA",
-    "url": "https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/684426",
-    "posted_date": "2026-12-09",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "VA",
-    "probability": "moderate",
-    "specialty": "General / Inpatient",
-    "is_top_specialty": false,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Days",
-    "requirements": []
-  },
-  {
     "id": "4d34432a1c68",
     "hospital": "Inova Fairfax Hospital (VA)",
     "title": "Women's Health Advanced Practice Provider (NP/PA)",
@@ -746,6 +726,26 @@
     "salary_range": null,
     "salary_min_annual": null,
     "shift": null,
+    "requirements": []
+  },
+  {
+    "id": "cb65da7ea6e0",
+    "hospital": "Inova Fairfax Hospital (VA)",
+    "title": "Gynecologic Oncology, Specialty Advanced Practice Provider (NP/PA)",
+    "location": "Fairfax, VA",
+    "url": "https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/684426",
+    "posted_date": "2026-12-09",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "VA",
+    "probability": "moderate",
+    "specialty": "General / Inpatient",
+    "is_top_specialty": false,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Days",
     "requirements": []
   },
   {
@@ -1553,6 +1553,32 @@
     "borough_tag": "Manhattan",
     "salary_range": "$148k \u2013 $179k/yr",
     "salary_min_annual": 148464,
+    "shift": "Rotating",
+    "requirements": [
+      "ACLS",
+      "PALS",
+      "BLS",
+      "Inpatient",
+      "Outpatient / Clinic"
+    ]
+  },
+  {
+    "id": "c56c551ceb93",
+    "hospital": "NYU Langone Health",
+    "title": "Physician Assistant - Inpatient Obstetrics - Post Partum Care and Neonatal Circumcision",
+    "location": "New York, NY",
+    "url": "https://jobs.nyulangone.org/job/24347135/physician-assistant-inpatient-obstetrics-post-partum-care-and-neonatal-circumcision-new-york-ny/",
+    "posted_date": "2026-12-23",
+    "is_new_grad_friendly": true,
+    "match_reason": "2+ Years Preferred: 'experience is preferred'",
+    "hub": "NYC",
+    "probability": "lower",
+    "specialty": "Obstetrics & Gynecology",
+    "is_top_specialty": false,
+    "is_outside_nyc": false,
+    "borough_tag": "Manhattan",
+    "salary_range": "$172k \u2013 $203k/yr",
+    "salary_min_annual": 172048,
     "shift": "Rotating",
     "requirements": [
       "ACLS",
