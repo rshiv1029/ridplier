@@ -157,17 +157,17 @@
     ]
   },
   {
-    "id": "a2b035bac11e",
+    "id": "7afb2d572114",
     "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Trauma",
+    "title": "Physician Assistant I - Neurosurgery",
     "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/92763/physician-asst-trauma-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2025-11-10",
+    "url": "https://jobs.hopkinsmedicine.org/job/96971/physician-assistant-neurosurgery-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-04-03",
     "is_new_grad_friendly": true,
     "match_reason": "New Grad Welcome: 'physician assistant i'",
     "hub": "MD",
     "probability": "high",
-    "specialty": "Emergency Medicine (ER)",
+    "specialty": "Surgery",
     "is_top_specialty": true,
     "is_outside_nyc": false,
     "borough_tag": null,
@@ -175,11 +175,31 @@
     "salary_min_annual": null,
     "shift": "Rotating",
     "requirements": [
-      "ACLS",
-      "ATLS",
-      "BLS",
       "Inpatient",
       "On-Call"
+    ]
+  },
+  {
+    "id": "6f0263094020",
+    "hospital": "Johns Hopkins Medicine (Johns Hopkins Bayview Medical Center)",
+    "title": "Physician Assistant Resident - Emergency Medicine",
+    "location": "Baltimore, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/104198/physician-assistant-resident-emergency-medicine-physician-assistant-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+    "posted_date": "2026-11-09",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "MD",
+    "probability": "moderate",
+    "specialty": "Emergency Medicine (ER)",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": null,
+    "requirements": [
+      "Trauma",
+      "ICU / Critical Care"
     ]
   },
   {
@@ -204,6 +224,32 @@
       "ACLS",
       "BLS",
       "Inpatient"
+    ]
+  },
+  {
+    "id": "517dd67c9973",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "NP or PA - Cardiothoracic Inpatient - Nocturnist",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/103265/physician-assistant-i-splty-card-or-cardiothoracic-inpatient-physician-assistant-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-10-13",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "MD",
+    "probability": "moderate",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Nights",
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "ICU / Critical Care",
+      "Inpatient",
+      "On-Call"
     ]
   },
   {
@@ -232,29 +278,6 @@
     ]
   },
   {
-    "id": "7afb2d572114",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Neurosurgery",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/96971/physician-assistant-neurosurgery-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-04-03",
-    "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
-    "hub": "MD",
-    "probability": "high",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "Inpatient",
-      "On-Call"
-    ]
-  },
-  {
     "id": "11dd06a289aa",
     "hospital": "Suburban Hospital (Johns Hopkins)",
     "title": "NP or PA - Cardiothoracic Inpatient",
@@ -280,26 +303,29 @@
     ]
   },
   {
-    "id": "6f0263094020",
-    "hospital": "Johns Hopkins Medicine (Johns Hopkins Bayview Medical Center)",
-    "title": "Physician Assistant Resident - Emergency Medicine",
-    "location": "Baltimore, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/104198/physician-assistant-resident-emergency-medicine-physician-assistant-us-md-baltimore-johns-hopkins-bayview-medical-center/",
-    "posted_date": "2026-11-09",
+    "id": "a2b035bac11e",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "Physician Assistant I - Trauma",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/92763/physician-asst-trauma-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2025-11-10",
     "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "match_reason": "New Grad Welcome: 'physician assistant i'",
     "hub": "MD",
-    "probability": "moderate",
+    "probability": "high",
     "specialty": "Emergency Medicine (ER)",
     "is_top_specialty": true,
     "is_outside_nyc": false,
     "borough_tag": null,
     "salary_range": null,
     "salary_min_annual": null,
-    "shift": null,
+    "shift": "Rotating",
     "requirements": [
-      "Trauma",
-      "ICU / Critical Care"
+      "ACLS",
+      "ATLS",
+      "BLS",
+      "Inpatient",
+      "On-Call"
     ]
   },
   {
@@ -322,32 +348,6 @@
     "shift": "Rotating",
     "requirements": [
       "Inpatient"
-    ]
-  },
-  {
-    "id": "517dd67c9973",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "NP or PA - Cardiothoracic Inpatient - Nocturnist",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/103265/physician-assistant-i-splty-card-or-cardiothoracic-inpatient-physician-assistant-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-10-13",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "MD",
-    "probability": "moderate",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Nights",
-    "requirements": [
-      "ACLS",
-      "BLS",
-      "ICU / Critical Care",
-      "Inpatient",
-      "On-Call"
     ]
   },
   {
@@ -579,26 +579,6 @@
     "requirements": []
   },
   {
-    "id": "204a998da692",
-    "hospital": "Inova Health System",
-    "title": "ICAR- Acute Care APP (NP/PA)",
-    "location": "Falls Church, VA",
-    "url": "https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/694396",
-    "posted_date": "2026-12-10",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "VA",
-    "probability": "moderate",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": null,
-    "requirements": []
-  },
-  {
     "id": "8062b8d2c7fb",
     "hospital": "Inova Fairfax Hospital (VA)",
     "title": "Inpatient Cardiac Surgery APP (NP/PA)",
@@ -664,6 +644,26 @@
       "Inpatient",
       "Outpatient / Clinic"
     ]
+  },
+  {
+    "id": "204a998da692",
+    "hospital": "Inova Health System",
+    "title": "ICAR- Acute Care APP (NP/PA)",
+    "location": "Falls Church, VA",
+    "url": "https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/694396",
+    "posted_date": "2026-12-10",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "VA",
+    "probability": "moderate",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": null,
+    "requirements": []
   },
   {
     "id": "4d34432a1c68",
