@@ -5,9 +5,9 @@
     "title": "Physician Assistant (PA), Evening Shift, Neurosurgery",
     "location": "Rockville, MD",
     "url": "https://adventisthealthcare.wd1.myworkdayjobs.com/en-US/AdventistHealthCareCareers/job/Rockville-MD/Physician-Assistant--PA---Day-or-Evening-Shift--Neurosurgery_R-043348",
-    "posted_date": "Recently",
+    "posted_date": "Posted 3 Days Ago",
     "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "match_reason": "1 Year Preferred: 'minimum of one year'",
     "hub": "MD",
     "probability": "moderate",
     "specialty": "Surgery",
@@ -17,7 +17,13 @@
     "salary_range": null,
     "salary_min_annual": null,
     "shift": "Evenings / Swing",
-    "requirements": []
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "Inpatient",
+      "Laceration / Suturing",
+      "On-Call"
+    ]
   },
   {
     "id": "006944dc7691",
@@ -25,7 +31,7 @@
     "title": "Physician Assistant (PA), Day Shift, Obstetrics",
     "location": "Silver Spring, MD",
     "url": "https://adventisthealthcare.wd1.myworkdayjobs.com/en-US/AdventistHealthCareCareers/job/Silver-Spring-MD/Physician-Assistant--PA---Day-Shift--Obstetrics_R-043908",
-    "posted_date": "Recently",
+    "posted_date": "Posted 30+ Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "MD",
@@ -37,7 +43,13 @@
     "salary_range": null,
     "salary_min_annual": null,
     "shift": "Days",
-    "requirements": []
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "Inpatient",
+      "Laceration / Suturing",
+      "Weekend / Holiday"
+    ]
   },
   {
     "id": "6423f773aba1",
@@ -45,7 +57,7 @@
     "title": "Surgical Physician Assistant, Day Shift, Surgery",
     "location": "Silver Spring, MD",
     "url": "https://adventisthealthcare.wd1.myworkdayjobs.com/en-US/AdventistHealthCareCareers/job/Silver-Spring-MD/Surgical-Physician-Assistant--Day-Shift--Surgery_R-044496",
-    "posted_date": "Recently",
+    "posted_date": "Posted 30+ Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "MD",
@@ -57,7 +69,13 @@
     "salary_range": null,
     "salary_min_annual": null,
     "shift": "Days",
-    "requirements": []
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "Inpatient",
+      "Laceration / Suturing",
+      "On-Call"
+    ]
   },
   {
     "id": "d437416fbb8c",
@@ -65,7 +83,7 @@
     "title": "Physician Assistant (PA), Day Shift, Obstetrics",
     "location": "Silver Spring, MD",
     "url": "https://adventisthealthcare.wd1.myworkdayjobs.com/en-US/AdventistHealthCareCareers/job/Silver-Spring-MD/Physician-Assistant--PA---Day-Shift--Obstetrics_R-044584-1",
-    "posted_date": "Posted 21 Days Ago",
+    "posted_date": "Posted 22 Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "1 Year Preferred: 'minimum of one year'",
     "hub": "MD",
@@ -92,9 +110,9 @@
     "title": "Physician Assistant (PA), Rotating Shift, Orthopedic Surgery",
     "location": "Rockville, MD",
     "url": "https://adventisthealthcare.wd1.myworkdayjobs.com/en-US/AdventistHealthCareCareers/job/Rockville-MD/Physician-Assistant--PA---Rotating-Shift--Orthopedic-Surgery_R-043546",
-    "posted_date": "Recently",
+    "posted_date": "Posted 30+ Days Ago",
     "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "match_reason": "1 Year Preferred: 'minimum of one year'",
     "hub": "MD",
     "probability": "moderate",
     "specialty": "Surgery",
@@ -104,7 +122,13 @@
     "salary_range": null,
     "salary_min_annual": null,
     "shift": "Rotating",
-    "requirements": []
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "Inpatient",
+      "Laceration / Suturing",
+      "On-Call"
+    ]
   },
   {
     "id": "1d1b7fea9a54",
@@ -112,9 +136,9 @@
     "title": "Physician Assistant (PA), Rotating Shift, Orthopedic Surgery",
     "location": "Rockville, MD",
     "url": "https://adventisthealthcare.wd1.myworkdayjobs.com/en-US/AdventistHealthCareCareers/job/Rockville-MD/Physician-Assistant--PA---Rotating-Shift--Orthopedic-Surgery_R-044099",
-    "posted_date": "Recently",
+    "posted_date": "Posted 30+ Days Ago",
     "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "match_reason": "1 Year Preferred: 'minimum of one year'",
     "hub": "MD",
     "probability": "moderate",
     "specialty": "Surgery",
@@ -124,15 +148,21 @@
     "salary_range": null,
     "salary_min_annual": null,
     "shift": "Rotating",
-    "requirements": []
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "Inpatient",
+      "Laceration / Suturing",
+      "On-Call"
+    ]
   },
   {
-    "id": "6f0263094020",
-    "hospital": "Johns Hopkins Medicine (Johns Hopkins Bayview Medical Center)",
-    "title": "Physician Assistant Resident - Emergency Medicine",
-    "location": "Baltimore, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/104198/physician-assistant-resident-emergency-medicine-physician-assistant-us-md-baltimore-johns-hopkins-bayview-medical-center/",
-    "posted_date": "2026-11-09",
+    "id": "7376d89c4c7d",
+    "hospital": "Sibley Memorial Hospital (Johns Hopkins)",
+    "title": "Malignant Hematology Oncology Inpatient - Acute Care NP / PA",
+    "location": "Washington, DC (MD Border)",
+    "url": "https://jobs.hopkinsmedicine.org/job/84275/app-oncology-breast-gyn-nursing-us-dc-washington-sibley-memorial-hospital/",
+    "posted_date": "2026-09-22",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "MD",
@@ -143,10 +173,33 @@
     "borough_tag": null,
     "salary_range": null,
     "salary_min_annual": null,
-    "shift": null,
+    "shift": "Weekends",
     "requirements": [
-      "Trauma",
-      "ICU / Critical Care"
+      "ACLS",
+      "BLS",
+      "Inpatient"
+    ]
+  },
+  {
+    "id": "990d757bdaa9",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "Physician Assistant I - Surgical",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/101276/physician-assistant-i-surgical-physician-assistant-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-09-16",
+    "is_new_grad_friendly": true,
+    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "hub": "MD",
+    "probability": "high",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
+      "Inpatient"
     ]
   },
   {
@@ -175,58 +228,12 @@
     ]
   },
   {
-    "id": "990d757bdaa9",
+    "id": "517dd67c9973",
     "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Surgical",
+    "title": "NP or PA - Cardiothoracic Inpatient - Nocturnist",
     "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/101276/physician-assistant-i-surgical-physician-assistant-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-09-16",
-    "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
-    "hub": "MD",
-    "probability": "high",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "Inpatient"
-    ]
-  },
-  {
-    "id": "7376d89c4c7d",
-    "hospital": "Sibley Memorial Hospital (Johns Hopkins)",
-    "title": "Malignant Hematology Oncology Inpatient - Acute Care NP / PA",
-    "location": "Washington, DC (MD Border)",
-    "url": "https://jobs.hopkinsmedicine.org/job/84275/app-oncology-breast-gyn-nursing-us-dc-washington-sibley-memorial-hospital/",
-    "posted_date": "2026-09-22",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "MD",
-    "probability": "moderate",
-    "specialty": "Emergency Medicine (ER)",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Weekends",
-    "requirements": [
-      "ACLS",
-      "BLS",
-      "Inpatient"
-    ]
-  },
-  {
-    "id": "f351b677628c",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "NP or PA - Cardiothoracic Inpatient - Rotating shift",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/101549/aprn-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-08-20",
+    "url": "https://jobs.hopkinsmedicine.org/job/103265/physician-assistant-i-splty-card-or-cardiothoracic-inpatient-physician-assistant-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-10-13",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "MD",
@@ -237,12 +244,13 @@
     "borough_tag": null,
     "salary_range": null,
     "salary_min_annual": null,
-    "shift": "Rotating",
+    "shift": "Nights",
     "requirements": [
       "ACLS",
       "BLS",
       "ICU / Critical Care",
-      "Inpatient"
+      "Inpatient",
+      "On-Call"
     ]
   },
   {
@@ -295,12 +303,35 @@
     ]
   },
   {
-    "id": "517dd67c9973",
+    "id": "6f0263094020",
+    "hospital": "Johns Hopkins Medicine (Johns Hopkins Bayview Medical Center)",
+    "title": "Physician Assistant Resident - Emergency Medicine",
+    "location": "Baltimore, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/104198/physician-assistant-resident-emergency-medicine-physician-assistant-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+    "posted_date": "2026-11-09",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "MD",
+    "probability": "moderate",
+    "specialty": "Emergency Medicine (ER)",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": null,
+    "requirements": [
+      "Trauma",
+      "ICU / Critical Care"
+    ]
+  },
+  {
+    "id": "f351b677628c",
     "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "NP or PA - Cardiothoracic Inpatient - Nocturnist",
+    "title": "NP or PA - Cardiothoracic Inpatient - Rotating shift",
     "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/103265/physician-assistant-i-splty-card-or-cardiothoracic-inpatient-physician-assistant-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-10-13",
+    "url": "https://jobs.hopkinsmedicine.org/job/101549/aprn-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-08-20",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "MD",
@@ -311,13 +342,12 @@
     "borough_tag": null,
     "salary_range": null,
     "salary_min_annual": null,
-    "shift": "Nights",
+    "shift": "Rotating",
     "requirements": [
       "ACLS",
       "BLS",
       "ICU / Critical Care",
-      "Inpatient",
-      "On-Call"
+      "Inpatient"
     ]
   },
   {
@@ -768,7 +798,7 @@
     "title": "Physician Assistant - Internal Medicine - Rotating - NYP/Westchester - Bronxville, NY",
     "location": "NYP/Westchester",
     "url": "https://nyp.wd1.myworkdayjobs.com/en-US/nypcareers/job/NYPWestchester/Physician-Assistants-at-NYP-Westchester--Rotating_00888997-1",
-    "posted_date": "Posted 15 Days Ago",
+    "posted_date": "Posted 16 Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
@@ -792,7 +822,7 @@
     "title": "Physician Assistant - Internal Medicine | Full-Time, Nights (Queens Campus)",
     "location": "NYP/Queens",
     "url": "https://nyp.wd1.myworkdayjobs.com/en-US/nypcareers/job/NYPQueens/Physician-Assistant---Internal-Medicine---Full-Time--Nights--Queens-Campus-_00890038",
-    "posted_date": "Posted 23 Days Ago",
+    "posted_date": "Posted 24 Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "New Grad Welcome: 'new graduates who have completed'",
     "hub": "NYC",
@@ -814,7 +844,7 @@
     "title": "Physician Assistant - Internal Medicine - Nights - NYP/Westchester - Bronxville, NY",
     "location": "NYP/Westchester",
     "url": "https://nyp.wd1.myworkdayjobs.com/en-US/nypcareers/job/NYPWestchester/Physician-Assistant---Internal-Medicine---Nights---NYP-Westchester---Bronxville--NY_00892269-1",
-    "posted_date": "Posted 7 Days Ago",
+    "posted_date": "Posted 8 Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
@@ -838,19 +868,22 @@
     "title": "Physician Assistant - Transplant Surgery - Nights - NYP/Columbia University Medical Center",
     "location": "NYP/Columbia University Irving Medical Center",
     "url": "https://nyp.wd1.myworkdayjobs.com/en-US/nypcareers/job/NYPColumbia-University-Irving-Medical-Center/Physician-Assistant---Transplant-Surgery---Nights---NYP-Columbia-University-Medical-Center_00886427",
-    "posted_date": "Posted 15 Days Ago",
+    "posted_date": "Posted 16 Days Ago",
     "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "match_reason": "New Grad Welcome: 'open to new grads'",
     "hub": "NYC",
-    "probability": "moderate",
+    "probability": "high",
     "specialty": "Surgery",
     "is_top_specialty": true,
     "is_outside_nyc": false,
     "borough_tag": "Manhattan",
-    "salary_range": null,
-    "salary_min_annual": null,
+    "salary_range": "$161k \u2013 $210k/yr",
+    "salary_min_annual": 161000,
     "shift": "Nights",
-    "requirements": []
+    "requirements": [
+      "Operating Room",
+      "Inpatient"
+    ]
   },
   {
     "id": "9b51eedcc409",
@@ -858,7 +891,7 @@
     "title": "Physician Assistant - Interventional Cardiology/Electrophysiology - Rotating - NYP/Columbia Medical Center",
     "location": "NYP/Columbia University Irving Medical Center",
     "url": "https://nyp.wd1.myworkdayjobs.com/en-US/nypcareers/job/NYPColumbia-University-Irving-Medical-Center/Physician-Assistant---Interventional-Cardiology-Electrophysiology---Rotating---NYP-Columbia-Medical-Center_00890178",
-    "posted_date": "Posted 24 Days Ago",
+    "posted_date": "Posted 25 Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
@@ -867,10 +900,14 @@
     "is_top_specialty": false,
     "is_outside_nyc": false,
     "borough_tag": "Manhattan",
-    "salary_range": null,
-    "salary_min_annual": null,
+    "salary_range": "$161k \u2013 $210k/yr",
+    "salary_min_annual": 161000,
     "shift": "Rotating",
-    "requirements": []
+    "requirements": [
+      "Inpatient",
+      "Outpatient / Clinic",
+      "Weekend / Holiday"
+    ]
   },
   {
     "id": "8a732d716b55",
@@ -878,19 +915,23 @@
     "title": "Physician Assistant - Thoracic Surgery Service - Days - NYP/Columbia University Medical Center",
     "location": "NYP/Columbia University Irving Medical Center",
     "url": "https://nyp.wd1.myworkdayjobs.com/en-US/nypcareers/job/NYPColumbia-University-Irving-Medical-Center/Physician-Assistant---Thoracic-Surgery-Service---Days---NYP-Columbia-University-Medical-Center_00886802-1",
-    "posted_date": "Posted 22 Days Ago",
+    "posted_date": "Posted 23 Days Ago",
     "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "match_reason": "1 Year Preferred: '1 year of experience'",
     "hub": "NYC",
     "probability": "moderate",
     "specialty": "Surgery",
     "is_top_specialty": true,
     "is_outside_nyc": false,
     "borough_tag": "Manhattan",
-    "salary_range": null,
-    "salary_min_annual": null,
+    "salary_range": "$161k \u2013 $210k/yr",
+    "salary_min_annual": 161000,
     "shift": "Days",
-    "requirements": []
+    "requirements": [
+      "Robotic Surgery",
+      "Inpatient",
+      "Weekend / Holiday"
+    ]
   },
   {
     "id": "34cdbf3056ea",
@@ -898,20 +939,21 @@
     "title": "Physician Assistant - Adult Acute Rehabilitation (Inpatient) - Rotating - NYP/Columbia University Medical Center",
     "location": "NYP/Columbia University Irving Medical Center",
     "url": "https://nyp.wd1.myworkdayjobs.com/en-US/nypcareers/job/NYPColumbia-University-Irving-Medical-Center/Physician-Assistant---Adult-Acute-Rehabilitation--Inpatient----Rotating---NYP-Columbia-University-Medical-Center_00887917",
-    "posted_date": "Posted 24 Days Ago",
+    "posted_date": "Posted 25 Days Ago",
     "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "match_reason": "2+ Years Preferred: 'preferred qualifications minimum of 2 years'",
     "hub": "NYC",
-    "probability": "moderate",
-    "specialty": "General / Inpatient",
+    "probability": "lower",
+    "specialty": "Cardiology",
     "is_top_specialty": false,
     "is_outside_nyc": false,
     "borough_tag": "Manhattan",
-    "salary_range": null,
-    "salary_min_annual": null,
+    "salary_range": "$161k \u2013 $210k/yr",
+    "salary_min_annual": 161000,
     "shift": "Rotating",
     "requirements": [
-      "Inpatient"
+      "Inpatient",
+      "Weekend / Holiday"
     ]
   },
   {
@@ -920,17 +962,17 @@
     "title": "Physician Assistant I - Primary Care/Outpatient Practice - Days - NYP/Queens Medical Group",
     "location": "NYP/Queens Medical Group",
     "url": "https://nyp.wd1.myworkdayjobs.com/en-US/nypcareers/job/NYPQueens-Medical-Group/Physician-Assistant-I---Internal-Medicine---Days---NYP-Queens-Medical-Group_00887882",
-    "posted_date": "Posted 23 Days Ago",
+    "posted_date": "Posted 24 Days Ago",
     "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "match_reason": "New Grad Welcome: 'new graduates who have completed'",
     "hub": "NYC",
     "probability": "high",
     "specialty": "Primary Care",
     "is_top_specialty": false,
     "is_outside_nyc": false,
     "borough_tag": "Queens",
-    "salary_range": null,
-    "salary_min_annual": null,
+    "salary_range": "$161k \u2013 $192k/yr",
+    "salary_min_annual": 161000,
     "shift": "Days",
     "requirements": [
       "Outpatient / Clinic"
@@ -972,14 +1014,20 @@
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
     "probability": "moderate",
-    "specialty": "General / Inpatient",
-    "is_top_specialty": false,
+    "specialty": "Emergency Medicine (ER)",
+    "is_top_specialty": true,
     "is_outside_nyc": false,
     "borough_tag": "Manhattan",
-    "salary_range": null,
-    "salary_min_annual": null,
+    "salary_range": "$161k \u2013 $210k/yr",
+    "salary_min_annual": 161000,
     "shift": "Days",
-    "requirements": []
+    "requirements": [
+      "ACLS",
+      "PALS",
+      "BLS",
+      "DEA",
+      "Inpatient"
+    ]
   },
   {
     "id": "d923489779b2",
@@ -2641,7 +2689,7 @@
     "title": "Advanced Practice Provider | PACU, Main Hospital Campus (Night Shift with Day Rotation)",
     "location": "New York, NY",
     "url": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Advanced-Practice-Provider---PACU--Main-Hospital-Campus--Nights-_104367-1",
-    "posted_date": "Posted 16 Days Ago",
+    "posted_date": "Posted 17 Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
@@ -2666,7 +2714,7 @@
     "title": "Advanced Practice Provider | Outpatient Neurology (Long Island)",
     "location": "Nassau, NY",
     "url": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/Nassau-NY/Advanced-Practice-Provider---Outpatient-Neurology--Long-Island-_104385-1",
-    "posted_date": "Posted 18 Days Ago",
+    "posted_date": "Posted 19 Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
@@ -2688,7 +2736,7 @@
     "title": "Advanced Practice Provider | Critical Care Medicine Nights",
     "location": "New York, NY",
     "url": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Advanced-Practice-Provider---Critical-Care-Medicine-Nights_104035",
-    "posted_date": "Posted 16 Days Ago",
+    "posted_date": "Posted 17 Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "2+ Years Preferred: 'experience is preferred'",
     "hub": "NYC",
@@ -2713,7 +2761,7 @@
     "title": "Advanced Practice Provider | Head & Neck Surgery \u2013 Operating Room",
     "location": "New York, NY",
     "url": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Advanced-Practice-Provider---Head---Neck-Surgery---Operating-Room_105207",
-    "posted_date": "Posted 7 Days Ago",
+    "posted_date": "Posted 8 Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
@@ -2738,7 +2786,7 @@
     "title": "Advanced Practice Provider | Solid Tumor GI Service \u2013 53rd Street (Outpatient)",
     "location": "New York, NY",
     "url": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Advanced-Practice-Provider---Solid-Tumor-GI-Service---53rd-Street--Outpatient-_104273-1",
-    "posted_date": "Posted 2 Days Ago",
+    "posted_date": "Posted 3 Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
@@ -2761,7 +2809,7 @@
     "title": "Advanced Practice Provider Oncology Fellowship, Hospice and Palliative Care",
     "location": "New York, NY",
     "url": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Advanced-Practice-Provider-Oncology-Fellowship--Hospice-and-Palliative-Care_104521-1",
-    "posted_date": "Posted 25 Days Ago",
+    "posted_date": "Posted 26 Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
@@ -2781,7 +2829,7 @@
     "title": "Advanced Practice Provider | Urgent Care Center and Clinical Decision Unit (Nights)",
     "location": "New York, NY",
     "url": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Advanced-Practice-Provider---Urgent-Care-Center-and-Clinical-Decision-Unit--Nights-_105224",
-    "posted_date": "Posted 7 Days Ago",
+    "posted_date": "Posted 8 Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
@@ -2833,7 +2881,7 @@
     "title": "Vice President Physician Assistant Services",
     "location": "New York, NY",
     "url": "https://hss.wd1.myworkdayjobs.com/en-US/HSS_Careers/job/New-York-NY/Vice-President-Physician-Assistant-Services_JR2026-106983",
-    "posted_date": "Posted 17 Days Ago",
+    "posted_date": "Posted 18 Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
@@ -2857,7 +2905,7 @@
     "title": "Physician Assistant - Dr. Liz Dennis",
     "location": "New York, NY",
     "url": "https://hss.wd1.myworkdayjobs.com/en-US/HSS_Careers/job/New-York-NY/Physician-Assistant---Dr-Liz-Dennis_JR2026-106948",
-    "posted_date": "Posted 15 Days Ago",
+    "posted_date": "Posted 16 Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
@@ -2886,7 +2934,7 @@
     "title": "Physician Assistant - Trauma Service Line",
     "location": "Stamford, CT",
     "url": "https://hss.wd1.myworkdayjobs.com/en-US/HSS_Careers/job/Stamford-CT/Physician-Assistant---Trauma-Service-Line_JR2026-107030",
-    "posted_date": "Posted 15 Days Ago",
+    "posted_date": "Posted 16 Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
@@ -2944,7 +2992,7 @@
     "title": "APP- Overnights",
     "location": "New York, NY",
     "url": "https://hss.wd1.myworkdayjobs.com/en-US/HSS_Careers/job/New-York-NY/Physician-Assistant--Overnights_JR2025-103014",
-    "posted_date": "Posted 2 Days Ago",
+    "posted_date": "Posted 3 Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
@@ -2969,7 +3017,7 @@
     "title": "Foot & Ankle Advanced Practice Provider (APP)",
     "location": "New York, NY",
     "url": "https://hss.wd1.myworkdayjobs.com/en-US/HSS_Careers/job/New-York-NY/Foot---Ankle-Advanced-Practice-Provider--APP-_JR2026-106734",
-    "posted_date": "Posted 4 Days Ago",
+    "posted_date": "Posted 5 Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
@@ -3043,7 +3091,7 @@
     "title": "Physician Assistant",
     "location": "Bronx, NY",
     "url": "https://montefiore.wd12.myworkdayjobs.com/en-US/MMC/job/Physician-Assistant_JR237129",
-    "posted_date": "Posted 10 Days Ago",
+    "posted_date": "Posted 11 Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
@@ -3233,7 +3281,7 @@
     "title": "Surgical Physician Assistant",
     "location": "Bronx, NY (Wakefield Campus)",
     "url": "https://montefiore.wd12.myworkdayjobs.com/en-US/MMC/job/600-East-233rd-Street/Surgical-Physician-Assistant_JR236409-1",
-    "posted_date": "Posted Yesterday",
+    "posted_date": "Posted 2 Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
