@@ -5,9 +5,9 @@
     "title": "Physician Assistant (PA), Evening Shift, Neurosurgery",
     "location": "Rockville, MD",
     "url": "https://adventisthealthcare.wd1.myworkdayjobs.com/en-US/AdventistHealthCareCareers/job/Rockville-MD/Physician-Assistant--PA---Day-or-Evening-Shift--Neurosurgery_R-043348",
-    "posted_date": "Recently",
+    "posted_date": "Posted 5 Days Ago",
     "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "match_reason": "1 Year Preferred: 'minimum of one year'",
     "hub": "MD",
     "probability": "moderate",
     "specialty": "Surgery",
@@ -17,7 +17,13 @@
     "salary_range": null,
     "salary_min_annual": null,
     "shift": "Evenings / Swing",
-    "requirements": []
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "Inpatient",
+      "Laceration / Suturing",
+      "On-Call"
+    ]
   },
   {
     "id": "006944dc7691",
@@ -130,29 +136,9 @@
     "title": "Physician Assistant (PA), Rotating Shift, Orthopedic Surgery",
     "location": "Rockville, MD",
     "url": "https://adventisthealthcare.wd1.myworkdayjobs.com/en-US/AdventistHealthCareCareers/job/Rockville-MD/Physician-Assistant--PA---Rotating-Shift--Orthopedic-Surgery_R-044099",
-    "posted_date": "Recently",
+    "posted_date": "Posted 30+ Days Ago",
     "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "MD",
-    "probability": "moderate",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": []
-  },
-  {
-    "id": "11dd06a289aa",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "NP or PA - Cardiothoracic Inpatient",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/96455/np-or-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-08-12",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "match_reason": "1 Year Preferred: 'minimum of one year'",
     "hub": "MD",
     "probability": "moderate",
     "specialty": "Surgery",
@@ -165,55 +151,9 @@
     "requirements": [
       "ACLS",
       "BLS",
-      "ICU / Critical Care",
-      "Inpatient"
-    ]
-  },
-  {
-    "id": "f351b677628c",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "NP or PA - Cardiothoracic Inpatient - Rotating shift",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/101549/aprn-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-08-20",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "MD",
-    "probability": "moderate",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "ACLS",
-      "BLS",
-      "ICU / Critical Care",
-      "Inpatient"
-    ]
-  },
-  {
-    "id": "990d757bdaa9",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Surgical",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/101276/physician-assistant-i-surgical-physician-assistant-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-09-16",
-    "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
-    "hub": "MD",
-    "probability": "high",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "Inpatient"
+      "Inpatient",
+      "Laceration / Suturing",
+      "On-Call"
     ]
   },
   {
@@ -238,6 +178,32 @@
       "ACLS",
       "BLS",
       "Inpatient"
+    ]
+  },
+  {
+    "id": "a2b035bac11e",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "Physician Assistant I - Trauma",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/92763/physician-asst-trauma-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2025-11-10",
+    "is_new_grad_friendly": true,
+    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "hub": "MD",
+    "probability": "high",
+    "specialty": "Emergency Medicine (ER)",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
+      "ACLS",
+      "ATLS",
+      "BLS",
+      "Inpatient",
+      "On-Call"
     ]
   },
   {
@@ -290,17 +256,17 @@
     ]
   },
   {
-    "id": "a2b035bac11e",
+    "id": "11dd06a289aa",
     "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Trauma",
+    "title": "NP or PA - Cardiothoracic Inpatient",
     "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/92763/physician-asst-trauma-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2025-11-10",
+    "url": "https://jobs.hopkinsmedicine.org/job/96455/np-or-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-08-12",
     "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "MD",
-    "probability": "high",
-    "specialty": "Emergency Medicine (ER)",
+    "probability": "moderate",
+    "specialty": "Surgery",
     "is_top_specialty": true,
     "is_outside_nyc": false,
     "borough_tag": null,
@@ -309,10 +275,78 @@
     "shift": "Rotating",
     "requirements": [
       "ACLS",
-      "ATLS",
       "BLS",
-      "Inpatient",
-      "On-Call"
+      "ICU / Critical Care",
+      "Inpatient"
+    ]
+  },
+  {
+    "id": "990d757bdaa9",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "Physician Assistant I - Surgical",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/101276/physician-assistant-i-surgical-physician-assistant-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-09-16",
+    "is_new_grad_friendly": true,
+    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "hub": "MD",
+    "probability": "high",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
+      "Inpatient"
+    ]
+  },
+  {
+    "id": "29d755231a79",
+    "hospital": "Johns Hopkins Medicine (Johns Hopkins Hospital)",
+    "title": "APP (NP or PA) Oncology Inpatient",
+    "location": "Baltimore, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/105742/app-np-or-pa-oncology-inpatient-advanced-practice-providers-us-md-baltimore-johns-hopkins-hospital/",
+    "posted_date": "2026-12-28",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "MD",
+    "probability": "moderate",
+    "specialty": "General / Inpatient",
+    "is_top_specialty": false,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Nights",
+    "requirements": [
+      "Inpatient"
+    ]
+  },
+  {
+    "id": "f351b677628c",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "NP or PA - Cardiothoracic Inpatient - Rotating shift",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/101549/aprn-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-08-20",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "MD",
+    "probability": "moderate",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "ICU / Critical Care",
+      "Inpatient"
     ]
   },
   {
@@ -674,26 +708,6 @@
     "requirements": []
   },
   {
-    "id": "4d34432a1c68",
-    "hospital": "Inova Fairfax Hospital (VA)",
-    "title": "Women's Health Advanced Practice Provider (NP/PA)",
-    "location": "Fairfax, VA",
-    "url": "https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/663857",
-    "posted_date": "2026-11-18",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "VA",
-    "probability": "moderate",
-    "specialty": "Obstetrics & Gynecology",
-    "is_top_specialty": false,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": null,
-    "requirements": []
-  },
-  {
     "id": "e98dd8205569",
     "hospital": "Inova Fairfax Hospital (VA)",
     "title": "Pediatric Neurology Advanced Practice Provider (NP/PA)",
@@ -801,48 +815,6 @@
     ]
   },
   {
-    "id": "3b0a591bb60d",
-    "hospital": "NewYork-Presbyterian (NYP)",
-    "title": "Physician Assistant - Electrophysiology | Full-Time, Days (Brooklyn Campus)",
-    "location": "NYP/Brooklyn Methodist Hospital",
-    "url": "https://nyp.wd1.myworkdayjobs.com/en-US/nypcareers/job/NYPBrooklyn-Methodist-Hospital/Physician-Assistant---Electrophysiology---Full-Time--Days--Brooklyn-Campus-_00891169-1",
-    "posted_date": "Posted 28 Days Ago",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "NYC",
-    "probability": "moderate",
-    "specialty": "Cardiology",
-    "is_top_specialty": false,
-    "is_outside_nyc": false,
-    "borough_tag": "Brooklyn",
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Days",
-    "requirements": []
-  },
-  {
-    "id": "355b9463d1d1",
-    "hospital": "NewYork-Presbyterian (NYP)",
-    "title": "Physician Assistant - Cardiac Surgery, Operating Room - Columbia University Campus",
-    "location": "NYP/Columbia University Irving Medical Center",
-    "url": "https://nyp.wd1.myworkdayjobs.com/en-US/nypcareers/job/NYPColumbia-University-Irving-Medical-Center/Physician-Assistant---Cardiac-Surgery--Operating-Room---Columbia-University-Campus_00884278",
-    "posted_date": "Posted 18 Days Ago",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "NYC",
-    "probability": "moderate",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": "Manhattan",
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": null,
-    "requirements": [
-      "Operating Room"
-    ]
-  },
-  {
     "id": "f147d50a233c",
     "hospital": "NewYork-Presbyterian (NYP)",
     "title": "Physician Assistant - Internal Medicine - Rotating - NYP/Westchester - Bronxville, NY",
@@ -887,26 +859,6 @@
     "requirements": [
       "Inpatient"
     ]
-  },
-  {
-    "id": "445409dfe3f3",
-    "hospital": "NewYork-Presbyterian (NYP)",
-    "title": "Physician Assistant - Interventional Radiology | Full-Time, Days (Brooklyn Campus)",
-    "location": "NYP/Brooklyn Methodist Hospital",
-    "url": "https://nyp.wd1.myworkdayjobs.com/en-US/nypcareers/job/NYPBrooklyn-Methodist-Hospital/Physician-Assistant---Interventional-Radiology---Full-Time--Days--Brooklyn-Campus-_00891317-2",
-    "posted_date": "Posted 11 Days Ago",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "NYC",
-    "probability": "moderate",
-    "specialty": "General / Inpatient",
-    "is_top_specialty": false,
-    "is_outside_nyc": false,
-    "borough_tag": "Brooklyn",
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Days",
-    "requirements": []
   },
   {
     "id": "0370c5cbfe2c",
@@ -2338,14 +2290,17 @@
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
     "probability": "moderate",
-    "specialty": "General / Inpatient",
-    "is_top_specialty": false,
+    "specialty": "Emergency Medicine (ER)",
+    "is_top_specialty": true,
     "is_outside_nyc": false,
     "borough_tag": "Brooklyn",
-    "salary_range": null,
-    "salary_min_annual": null,
+    "salary_range": "$131k \u2013 $175k/yr",
+    "salary_min_annual": 131127,
     "shift": null,
-    "requirements": []
+    "requirements": [
+      "Inpatient",
+      "Outpatient / Clinic"
+    ]
   },
   {
     "id": "4c6592e5883e",
@@ -2362,10 +2317,13 @@
     "is_top_specialty": false,
     "is_outside_nyc": false,
     "borough_tag": "Brooklyn",
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": null,
-    "requirements": []
+    "salary_range": "$131k \u2013 $175k/yr",
+    "salary_min_annual": 131127,
+    "shift": "Nights",
+    "requirements": [
+      "Trauma",
+      "Inpatient"
+    ]
   },
   {
     "id": "b2098ad171d6",
@@ -2378,14 +2336,16 @@
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
     "probability": "moderate",
-    "specialty": "General / Inpatient",
-    "is_top_specialty": false,
+    "specialty": "Surgery",
+    "is_top_specialty": true,
     "is_outside_nyc": false,
     "borough_tag": "Brooklyn",
-    "salary_range": null,
-    "salary_min_annual": null,
+    "salary_range": "$131k \u2013 $175k/yr",
+    "salary_min_annual": 131127,
     "shift": null,
-    "requirements": []
+    "requirements": [
+      "Outpatient / Clinic"
+    ]
   },
   {
     "id": "492ded9910d2",
@@ -2402,30 +2362,14 @@
     "is_top_specialty": true,
     "is_outside_nyc": false,
     "borough_tag": "Bronx",
-    "salary_range": null,
-    "salary_min_annual": null,
+    "salary_range": "$134k \u2013 $178k/yr",
+    "salary_min_annual": 134405,
     "shift": null,
-    "requirements": []
-  },
-  {
-    "id": "ab1385a8dbe0",
-    "hospital": "NYC Health + Hospitals (NYC Health + Hospitals - Correctional Health Services)",
-    "title": "Physician Assistant, Correctional Health Services *Sunday-Thursday, 8am - 4pm*",
-    "location": "New York City (NYC (Correctional Health)), NY",
-    "url": "https://www.pagny.org/careers/physician-assistant-correctional-health-services-sunday-thursday-8am-4pm",
-    "posted_date": "Sep 08, 2026",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "NYC",
-    "probability": "moderate",
-    "specialty": "General / Inpatient",
-    "is_top_specialty": false,
-    "is_outside_nyc": false,
-    "borough_tag": "NYC (Correctional Health)",
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Days",
-    "requirements": []
+    "requirements": [
+      "BLS",
+      "Trauma",
+      "Lines / Airway"
+    ]
   },
   {
     "id": "1b6d109f0754",
@@ -2438,14 +2382,304 @@
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "NYC",
     "probability": "moderate",
-    "specialty": "General / Inpatient",
-    "is_top_specialty": false,
+    "specialty": "Emergency Medicine (ER)",
+    "is_top_specialty": true,
     "is_outside_nyc": false,
     "borough_tag": "NYC (Correctional Health)",
     "salary_range": null,
     "salary_min_annual": null,
     "shift": "Evenings / Swing",
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "On-Call"
+    ]
+  },
+  {
+    "id": "921a8856bd98",
+    "hospital": "NYC Health + Hospitals (NYC Health + Hospitals - South Brooklyn Health)",
+    "title": "Physician Assistant - Surgery",
+    "location": "New York City (Brooklyn), NY",
+    "url": "https://www.pagny.org/careers/physician-assistant-surgery-9",
+    "posted_date": "Jul 13, 2026",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "NYC",
+    "probability": "moderate",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": "Brooklyn",
+    "salary_range": "$131k \u2013 $175k/yr",
+    "salary_min_annual": 131127,
+    "shift": null,
+    "requirements": [
+      "Operating Room",
+      "Inpatient",
+      "Outpatient / Clinic"
+    ]
+  },
+  {
+    "id": "c2c85d5c20fe",
+    "hospital": "NYC Health + Hospitals (Health Equity for Adolescents in the Legal System - Brooklyn)",
+    "title": "Physician Assistant - Health Equity for Adolescents in the Legal System (HEAL)",
+    "location": "New York City (NYC (5 Boroughs)), NY",
+    "url": "https://www.pagny.org/careers/physician-assistant-health-equity-for-adolescents-in-the-legal-system-heal-3",
+    "posted_date": "Jun 12, 2026",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "NYC",
+    "probability": "moderate",
+    "specialty": "Obstetrics & Gynecology",
+    "is_top_specialty": false,
+    "is_outside_nyc": false,
+    "borough_tag": "NYC (5 Boroughs)",
+    "salary_range": "$131k \u2013 $175k/yr",
+    "salary_min_annual": 131127,
+    "shift": null,
     "requirements": []
+  },
+  {
+    "id": "626adbd35db2",
+    "hospital": "NYC Health + Hospitals (NYC Health + Hospitals - Jacobi)",
+    "title": "Physician Assistant - Medicine / Gastrointestinal",
+    "location": "New York City (Bronx), NY",
+    "url": "https://www.pagny.org/careers/physician-assistant-medicine-gastrointestinal",
+    "posted_date": "May 14, 2026",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "NYC",
+    "probability": "moderate",
+    "specialty": "Emergency Medicine (ER)",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": "Bronx",
+    "salary_range": "$131k \u2013 $175k/yr",
+    "salary_min_annual": 131127,
+    "shift": null,
+    "requirements": [
+      "Trauma"
+    ]
+  },
+  {
+    "id": "eb2fcd638b48",
+    "hospital": "NYC Health + Hospitals (NYC Health + Hospitals - Harlem)",
+    "title": "Physician Assistant - Plastic Surgery",
+    "location": "New York City (Manhattan), NY",
+    "url": "https://www.pagny.org/careers/physician-assistant-plastic-surgery-2",
+    "posted_date": "Apr 29, 2026",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "NYC",
+    "probability": "moderate",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": "Manhattan",
+    "salary_range": "$131k \u2013 $175k/yr",
+    "salary_min_annual": 131127,
+    "shift": "Days",
+    "requirements": [
+      "BLS",
+      "NYS Infection Control"
+    ]
+  },
+  {
+    "id": "3fee292895aa",
+    "hospital": "NYC Health + Hospitals (NYC Health + Hospitals - South Brooklyn Health)",
+    "title": "Physician Assistant - Surgery",
+    "location": "New York City (Brooklyn), NY",
+    "url": "https://www.pagny.org/careers/physician-assistant-surgery-7",
+    "posted_date": "Apr 01, 2026",
+    "is_new_grad_friendly": true,
+    "match_reason": "New Grad Welcome: 'new grads welcome'",
+    "hub": "NYC",
+    "probability": "high",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": "Brooklyn",
+    "salary_range": "$131k \u2013 $175k/yr",
+    "salary_min_annual": 131127,
+    "shift": null,
+    "requirements": [
+      "Operating Room",
+      "Inpatient",
+      "Outpatient / Clinic"
+    ]
+  },
+  {
+    "id": "ea2db1fe9951",
+    "hospital": "NYC Health + Hospitals (NYC Health + Hospitals - Kings County)",
+    "title": "Physician Assistant - Catheterization Lab",
+    "location": "New York City (Brooklyn), NY",
+    "url": "https://www.pagny.org/careers/physician-assistant-catheterization-lab",
+    "posted_date": "Dec 01, 2025",
+    "is_new_grad_friendly": true,
+    "match_reason": "1 Year Preferred: '1 year experience'",
+    "hub": "NYC",
+    "probability": "moderate",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": "Brooklyn",
+    "salary_range": "$131k \u2013 $175k/yr",
+    "salary_min_annual": 131127,
+    "shift": "Rotating",
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "Trauma",
+      "ICU / Critical Care",
+      "Inpatient"
+    ]
+  },
+  {
+    "id": "76131c3561aa",
+    "hospital": "NYC Health + Hospitals (NYC Health + Hospitals - Kings County)",
+    "title": "Physician Assistant - Cardiology",
+    "location": "New York City (Brooklyn), NY",
+    "url": "https://www.pagny.org/careers/physician-assistant-cardiology-2",
+    "posted_date": "Dec 01, 2025",
+    "is_new_grad_friendly": true,
+    "match_reason": "1 Year Preferred: '1 year experience'",
+    "hub": "NYC",
+    "probability": "moderate",
+    "specialty": "Cardiology",
+    "is_top_specialty": false,
+    "is_outside_nyc": false,
+    "borough_tag": "Brooklyn",
+    "salary_range": "$131k \u2013 $175k/yr",
+    "salary_min_annual": 131127,
+    "shift": null,
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "Trauma",
+      "ICU / Critical Care",
+      "Inpatient"
+    ]
+  },
+  {
+    "id": "1eb8cae6288d",
+    "hospital": "NYC Health + Hospitals (NYC Health + Hospitals - Lincoln)",
+    "title": "Physician Assistant - Pulmonary",
+    "location": "New York City (Bronx), NY",
+    "url": "https://www.pagny.org/careers/physician-assistant-pulmonary-critical-care",
+    "posted_date": "Nov 13, 2025",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "NYC",
+    "probability": "moderate",
+    "specialty": "General / Inpatient",
+    "is_top_specialty": false,
+    "is_outside_nyc": false,
+    "borough_tag": "Bronx",
+    "salary_range": "$131k \u2013 $175k/yr",
+    "salary_min_annual": 131127,
+    "shift": "Days",
+    "requirements": [
+      "Trauma"
+    ]
+  },
+  {
+    "id": "6afb32d2388d",
+    "hospital": "NYC Health + Hospitals (NYC Health + Hospitals - Metropolitan)",
+    "title": "Physician Assistant - Medicine",
+    "location": "New York City (Manhattan), NY",
+    "url": "https://www.pagny.org/careers/physician-assistant-medicine-2",
+    "posted_date": "Oct 10, 2025",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "NYC",
+    "probability": "moderate",
+    "specialty": "Primary Care",
+    "is_top_specialty": false,
+    "is_outside_nyc": false,
+    "borough_tag": "Manhattan",
+    "salary_range": "$131k \u2013 $175k/yr",
+    "salary_min_annual": 131127,
+    "shift": null,
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "Outpatient / Clinic",
+      "Epic EMR",
+      "On-Call"
+    ]
+  },
+  {
+    "id": "78c8bce2ec8a",
+    "hospital": "NYC Health + Hospitals (NYC Health + Hospitals - North Central Bronx)",
+    "title": "Physician Assistant - Surgery",
+    "location": "New York City (Bronx), NY",
+    "url": "https://www.pagny.org/careers/physician-assistant-surgery-4",
+    "posted_date": "Sep 30, 2025",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "NYC",
+    "probability": "moderate",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": "Bronx",
+    "salary_range": "$131k \u2013 $175k/yr",
+    "salary_min_annual": 131127,
+    "shift": null,
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "Trauma"
+    ]
+  },
+  {
+    "id": "fdbee35278f0",
+    "hospital": "NYC Health + Hospitals (NYC Health + Hospitals - Jacobi)",
+    "title": "Physician Assistant - Surgery / Breast",
+    "location": "New York City (Bronx), NY",
+    "url": "https://www.pagny.org/careers/physician-assistant-surgery-breast",
+    "posted_date": "Jul 29, 2025",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "NYC",
+    "probability": "moderate",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": "Bronx",
+    "salary_range": "$131k \u2013 $175k/yr",
+    "salary_min_annual": 131127,
+    "shift": null,
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "Trauma"
+    ]
+  },
+  {
+    "id": "caa754ccfe22",
+    "hospital": "NYC Health + Hospitals (NYC Health + Hospitals - Harlem)",
+    "title": "Physician Assistant - Neonatology",
+    "location": "New York City (Manhattan), NY",
+    "url": "https://www.pagny.org/careers/physician-assistant-pediatrics",
+    "posted_date": "Jul 29, 2025",
+    "is_new_grad_friendly": true,
+    "match_reason": "2+ Years Preferred: 'minimum 2 years'",
+    "hub": "NYC",
+    "probability": "lower",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": "Manhattan",
+    "salary_range": "$131k \u2013 $175k/yr",
+    "salary_min_annual": 131127,
+    "shift": null,
+    "requirements": [
+      "BLS",
+      "NYS Infection Control",
+      "ICU / Critical Care",
+      "Lines / Airway"
+    ]
   },
   {
     "id": "befdfcc7286d",
@@ -2569,29 +2803,6 @@
     ]
   },
   {
-    "id": "ba69ab26705e",
-    "hospital": "Memorial Sloan Kettering (MSKCC)",
-    "title": "Advanced Practice Provider | Solid Tumor GI Service \u2013 53rd Street (Outpatient)",
-    "location": "New York, NY",
-    "url": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Advanced-Practice-Provider---Solid-Tumor-GI-Service---53rd-Street--Outpatient-_104273-1",
-    "posted_date": "Posted 5 Days Ago",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "NYC",
-    "probability": "moderate",
-    "specialty": "Primary Care",
-    "is_top_specialty": false,
-    "is_outside_nyc": false,
-    "borough_tag": "Manhattan",
-    "salary_range": "$156k \u2013 $197k/yr",
-    "salary_min_annual": 155500,
-    "shift": "Days",
-    "requirements": [
-      "BLS",
-      "Outpatient / Clinic"
-    ]
-  },
-  {
     "id": "5f3a996c9b47",
     "hospital": "Memorial Sloan Kettering (MSKCC)",
     "title": "Advanced Practice Provider Oncology Fellowship, Hospice and Palliative Care",
@@ -2633,6 +2844,35 @@
       "ACLS",
       "BLS",
       "ICU / Critical Care"
+    ]
+  },
+  {
+    "id": "7e0b74dc0c4b",
+    "hospital": "Hospital for Special Surgery (HSS)",
+    "title": "Physician Assistant - Dr. Blaine",
+    "location": "Stamford, CT",
+    "url": "https://hss.wd1.myworkdayjobs.com/en-US/HSS_Careers/job/Stamford-CT/Physician-Assistant---Dr-Blaine_JR2026-107212",
+    "posted_date": "Posted Today",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "NYC",
+    "probability": "moderate",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": true,
+    "borough_tag": "Outside NYC Suburbs",
+    "salary_range": "$163k \u2013 $180k/yr",
+    "salary_min_annual": 162905,
+    "shift": null,
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "NYS Infection Control",
+      "First-Assist",
+      "Operating Room",
+      "Inpatient",
+      "Outpatient / Clinic",
+      "Weekend / Holiday"
     ]
   },
   {
@@ -2872,26 +3112,6 @@
       "Inpatient",
       "Outpatient / Clinic"
     ]
-  },
-  {
-    "id": "0a8b5129c702",
-    "hospital": "Montefiore Health System",
-    "title": "Physician Assistant",
-    "location": "Bronx, NY (Moses Campus)",
-    "url": "https://montefiore.wd12.myworkdayjobs.com/en-US/MMC/job/111-East-210th-Street/Physician-Assistant_JR235843-2",
-    "posted_date": "Posted 13 Days Ago",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "NYC",
-    "probability": "moderate",
-    "specialty": "General / Inpatient",
-    "is_top_specialty": false,
-    "is_outside_nyc": false,
-    "borough_tag": "Bronx",
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": null,
-    "requirements": []
   },
   {
     "id": "18d40eb975bd",
