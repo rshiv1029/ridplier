@@ -157,34 +157,12 @@
     ]
   },
   {
-    "id": "990d757bdaa9",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Surgical",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/101276/physician-assistant-i-surgical-physician-assistant-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-09-16",
-    "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
-    "hub": "MD",
-    "probability": "high",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "Inpatient"
-    ]
-  },
-  {
-    "id": "11dd06a289aa",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "NP or PA - Cardiothoracic Inpatient",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/96455/np-or-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-08-12",
+    "id": "7d2ef762b111",
+    "hospital": "Adventist HealthCare (Shady Grove / White Oak)",
+    "title": "Physician Assistant (PA), Rotating Shift, Surgery Department",
+    "location": "Rockville, MD",
+    "url": "https://adventisthealthcare.wd1.myworkdayjobs.com/en-US/AdventistHealthCareCareers/job/Rockville-MD/Physician-Assistant--PA---Rotating-Shift--Surgery-Department_R-044788",
+    "posted_date": "Posted Today",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "MD",
@@ -199,33 +177,9 @@
     "requirements": [
       "ACLS",
       "BLS",
-      "ICU / Critical Care",
-      "Inpatient"
-    ]
-  },
-  {
-    "id": "f351b677628c",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "NP or PA - Cardiothoracic Inpatient - Rotating shift",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/101549/aprn-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-08-20",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "MD",
-    "probability": "moderate",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "ACLS",
-      "BLS",
-      "ICU / Critical Care",
-      "Inpatient"
+      "Inpatient",
+      "Laceration / Suturing",
+      "On-Call"
     ]
   },
   {
@@ -276,29 +230,6 @@
     ]
   },
   {
-    "id": "6f0263094020",
-    "hospital": "Johns Hopkins Medicine (Johns Hopkins Bayview Medical Center)",
-    "title": "Physician Assistant Resident - Emergency Medicine",
-    "location": "Baltimore, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/104198/physician-assistant-resident-emergency-medicine-physician-assistant-us-md-baltimore-johns-hopkins-bayview-medical-center/",
-    "posted_date": "2026-11-09",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "MD",
-    "probability": "moderate",
-    "specialty": "Emergency Medicine (ER)",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": null,
-    "requirements": [
-      "Trauma",
-      "ICU / Critical Care"
-    ]
-  },
-  {
     "id": "517dd67c9973",
     "hospital": "Suburban Hospital (Johns Hopkins)",
     "title": "NP or PA - Cardiothoracic Inpatient - Nocturnist",
@@ -322,6 +253,50 @@
       "ICU / Critical Care",
       "Inpatient",
       "On-Call"
+    ]
+  },
+  {
+    "id": "29d755231a79",
+    "hospital": "Johns Hopkins Medicine (Johns Hopkins Hospital)",
+    "title": "APP (NP or PA) Oncology Inpatient",
+    "location": "Baltimore, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/105742/app-np-or-pa-oncology-inpatient-advanced-practice-providers-us-md-baltimore-johns-hopkins-hospital/",
+    "posted_date": "2026-12-28",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "MD",
+    "probability": "moderate",
+    "specialty": "General / Inpatient",
+    "is_top_specialty": false,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Nights",
+    "requirements": [
+      "Inpatient"
+    ]
+  },
+  {
+    "id": "990d757bdaa9",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "Physician Assistant I - Surgical",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/101276/physician-assistant-i-surgical-physician-assistant-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-09-16",
+    "is_new_grad_friendly": true,
+    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "hub": "MD",
+    "probability": "high",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
+      "Inpatient"
     ]
   },
   {
@@ -351,25 +326,51 @@
     ]
   },
   {
-    "id": "29d755231a79",
-    "hospital": "Johns Hopkins Medicine (Johns Hopkins Hospital)",
-    "title": "APP (NP or PA) Oncology Inpatient",
-    "location": "Baltimore, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/105742/app-np-or-pa-oncology-inpatient-advanced-practice-providers-us-md-baltimore-johns-hopkins-hospital/",
-    "posted_date": "2026-12-28",
+    "id": "f351b677628c",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "NP or PA - Cardiothoracic Inpatient - Rotating shift",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/101549/aprn-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-08-20",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "MD",
     "probability": "moderate",
-    "specialty": "General / Inpatient",
-    "is_top_specialty": false,
+    "specialty": "Surgery",
+    "is_top_specialty": true,
     "is_outside_nyc": false,
     "borough_tag": null,
     "salary_range": null,
     "salary_min_annual": null,
-    "shift": "Nights",
+    "shift": "Rotating",
     "requirements": [
+      "ACLS",
+      "BLS",
+      "ICU / Critical Care",
       "Inpatient"
+    ]
+  },
+  {
+    "id": "6f0263094020",
+    "hospital": "Johns Hopkins Medicine (Johns Hopkins Bayview Medical Center)",
+    "title": "Physician Assistant Resident - Emergency Medicine",
+    "location": "Baltimore, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/104198/physician-assistant-resident-emergency-medicine-physician-assistant-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+    "posted_date": "2026-11-09",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "MD",
+    "probability": "moderate",
+    "specialty": "Emergency Medicine (ER)",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": null,
+    "requirements": [
+      "Trauma",
+      "ICU / Critical Care"
     ]
   },
   {
@@ -393,6 +394,31 @@
     "requirements": [
       "ACLS",
       "BLS",
+      "Inpatient"
+    ]
+  },
+  {
+    "id": "11dd06a289aa",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "NP or PA - Cardiothoracic Inpatient",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/96455/np-or-pa-cardiothoracic-inpatient-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-08-12",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "MD",
+    "probability": "moderate",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "ICU / Critical Care",
       "Inpatient"
     ]
   },
@@ -591,6 +617,26 @@
     "location": "Fairfax, VA",
     "url": "https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/687970",
     "posted_date": "2026-12-22",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "VA",
+    "probability": "moderate",
+    "specialty": "General / Inpatient",
+    "is_top_specialty": false,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": null,
+    "requirements": []
+  },
+  {
+    "id": "6dae7c80a830",
+    "hospital": "Inova Health System",
+    "title": "Inova Cares Families Herndon - Advanced Practice Provider (NP/PA)",
+    "location": "Herndon, VA",
+    "url": "https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/695291",
+    "posted_date": "2026-12-29",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
     "hub": "VA",
@@ -1151,6 +1197,32 @@
       "PALS",
       "BLS",
       "ICU / Critical Care",
+      "Inpatient",
+      "Outpatient / Clinic"
+    ]
+  },
+  {
+    "id": "30ea7bd922b8",
+    "hospital": "NYU Langone / NYC H+H Bellevue",
+    "title": "Physician Assistant - Bellevue - Pulmonology Department",
+    "location": "New York, NY",
+    "url": "https://jobs.nyulangone.org/job/24357459/physician-assistant-bellevue-pulmonology-department-new-york-ny/",
+    "posted_date": "2026-12-29",
+    "is_new_grad_friendly": true,
+    "match_reason": "2+ Years Preferred: 'experience is preferred'",
+    "hub": "NYC",
+    "probability": "lower",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": "Manhattan",
+    "salary_range": "$126k \u2013 $142k/yr",
+    "salary_min_annual": 126000,
+    "shift": "Days",
+    "requirements": [
+      "ACLS",
+      "PALS",
+      "BLS",
       "Inpatient",
       "Outpatient / Clinic"
     ]
@@ -1967,6 +2039,32 @@
     ]
   },
   {
+    "id": "6e71a0829719",
+    "hospital": "NYU Langone Health",
+    "title": "Nurse Practitioner or Physician Assistant - Medical Oncology Float - Manhattan - 10 hr Days",
+    "location": "New York, NY",
+    "url": "https://jobs.nyulangone.org/job/24357466/nurse-practitioner-or-physician-assistant-medical-oncology-float-manhattan-10-hr-days-new-york-ny/",
+    "posted_date": "2026-12-29",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "NYC",
+    "probability": "moderate",
+    "specialty": "Cardiology",
+    "is_top_specialty": false,
+    "is_outside_nyc": false,
+    "borough_tag": "Manhattan",
+    "salary_range": "$159k \u2013 $190k/yr",
+    "salary_min_annual": 159107,
+    "shift": "Days",
+    "requirements": [
+      "ACLS",
+      "PALS",
+      "BLS",
+      "Inpatient",
+      "Outpatient / Clinic"
+    ]
+  },
+  {
     "id": "006b8ef63a98",
     "hospital": "NYU Langone Health",
     "title": "Nurse Practitioner or Physician Assistant - Endourology & Male Sexual Health - Manhattan - 10hr Days *Urology experience strongly preferred",
@@ -2189,32 +2287,6 @@
     "is_top_specialty": true,
     "is_outside_nyc": true,
     "borough_tag": "Long Island (Outside City)",
-    "salary_range": "$152k \u2013 $182k/yr",
-    "salary_min_annual": 151531,
-    "shift": "Days",
-    "requirements": [
-      "ACLS",
-      "PALS",
-      "BLS",
-      "Inpatient",
-      "Outpatient / Clinic"
-    ]
-  },
-  {
-    "id": "21ba2f2b604e",
-    "hospital": "NYU Langone Health",
-    "title": "NP or PA - Thoracic Medical Oncology / Interventional Pulmonology - Manhattan - 10hr Days *Prior onc or surgical experience",
-    "location": "New York, NY",
-    "url": "https://jobs.nyulangone.org/job/24236632/np-or-pa-thoracic-medical-oncology-interventional-pulmonology-manhattan-10hr-days-prior-onc-or-surgical-experience-new-york-ny/",
-    "posted_date": "2026-11-20",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "NYC",
-    "probability": "moderate",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": "Manhattan",
     "salary_range": "$152k \u2013 $182k/yr",
     "salary_min_annual": 151531,
     "shift": "Days",
@@ -3286,32 +3358,6 @@
     "title": "Surgical Physician Assistant",
     "location": "Bronx, NY (Moses Campus)",
     "url": "https://montefiore.wd12.myworkdayjobs.com/en-US/MMC/job/111-East-210th-Street/Surgical-Physician-Assistant_JR235681-1",
-    "posted_date": "Posted 30+ Days Ago",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "NYC",
-    "probability": "moderate",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": "Bronx",
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "ACLS",
-      "First-Assist",
-      "Operating Room",
-      "I&D / Abscess",
-      "Lines / Airway"
-    ]
-  },
-  {
-    "id": "3f8b276d1b2d",
-    "hospital": "Montefiore Health System",
-    "title": "Surgical Physician Assistant",
-    "location": "Bronx, NY (Moses Campus)",
-    "url": "https://montefiore.wd12.myworkdayjobs.com/en-US/MMC/job/111-East-210th-Street/Surgical-Physician-Assistant_JR235804-2",
     "posted_date": "Posted 30+ Days Ago",
     "is_new_grad_friendly": true,
     "match_reason": "Standard PA listing (typical hospital boilerplate)",
