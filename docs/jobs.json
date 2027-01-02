@@ -205,6 +205,30 @@
     ]
   },
   {
+    "id": "7376d89c4c7d",
+    "hospital": "Sibley Memorial Hospital (Johns Hopkins)",
+    "title": "Malignant Hematology Oncology Inpatient - Acute Care NP / PA",
+    "location": "Washington, DC (MD Border)",
+    "url": "https://jobs.hopkinsmedicine.org/job/84275/app-oncology-breast-gyn-nursing-us-dc-washington-sibley-memorial-hospital/",
+    "posted_date": "2026-09-22",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "MD",
+    "probability": "moderate",
+    "specialty": "Emergency Medicine (ER)",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Weekends",
+    "requirements": [
+      "ACLS",
+      "BLS",
+      "Inpatient"
+    ]
+  },
+  {
     "id": "f351b677628c",
     "hospital": "Suburban Hospital (Johns Hopkins)",
     "title": "NP or PA - Cardiothoracic Inpatient - Rotating shift",
@@ -230,30 +254,6 @@
     ]
   },
   {
-    "id": "7376d89c4c7d",
-    "hospital": "Sibley Memorial Hospital (Johns Hopkins)",
-    "title": "Malignant Hematology Oncology Inpatient - Acute Care NP / PA",
-    "location": "Washington, DC (MD Border)",
-    "url": "https://jobs.hopkinsmedicine.org/job/84275/app-oncology-breast-gyn-nursing-us-dc-washington-sibley-memorial-hospital/",
-    "posted_date": "2026-09-22",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "MD",
-    "probability": "moderate",
-    "specialty": "Emergency Medicine (ER)",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Weekends",
-    "requirements": [
-      "ACLS",
-      "BLS",
-      "Inpatient"
-    ]
-  },
-  {
     "id": "832a1a0f58c1",
     "hospital": "Johns Hopkins Medicine (Johns Hopkins Bayview Medical Center)",
     "title": "APP (NP or PA) Radiology",
@@ -275,100 +275,6 @@
       "ACLS",
       "BLS",
       "ICU / Critical Care"
-    ]
-  },
-  {
-    "id": "a2b035bac11e",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Trauma",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/92763/physician-asst-trauma-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2025-11-10",
-    "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
-    "hub": "MD",
-    "probability": "high",
-    "specialty": "Emergency Medicine (ER)",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "ACLS",
-      "ATLS",
-      "BLS",
-      "Inpatient",
-      "On-Call"
-    ]
-  },
-  {
-    "id": "29d755231a79",
-    "hospital": "Johns Hopkins Medicine (Johns Hopkins Hospital)",
-    "title": "APP (NP or PA) Oncology Inpatient",
-    "location": "Baltimore, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/105742/app-np-or-pa-oncology-inpatient-advanced-practice-providers-us-md-baltimore-johns-hopkins-hospital/",
-    "posted_date": "2026-12-28",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "MD",
-    "probability": "moderate",
-    "specialty": "General / Inpatient",
-    "is_top_specialty": false,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Nights",
-    "requirements": [
-      "Inpatient"
-    ]
-  },
-  {
-    "id": "6f0263094020",
-    "hospital": "Johns Hopkins Medicine (Johns Hopkins Bayview Medical Center)",
-    "title": "Physician Assistant Resident - Emergency Medicine",
-    "location": "Baltimore, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/104198/physician-assistant-resident-emergency-medicine-physician-assistant-us-md-baltimore-johns-hopkins-bayview-medical-center/",
-    "posted_date": "2026-11-09",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "MD",
-    "probability": "moderate",
-    "specialty": "Emergency Medicine (ER)",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": null,
-    "requirements": [
-      "Trauma",
-      "ICU / Critical Care"
-    ]
-  },
-  {
-    "id": "7afb2d572114",
-    "hospital": "Suburban Hospital (Johns Hopkins)",
-    "title": "Physician Assistant I - Neurosurgery",
-    "location": "Bethesda, MD",
-    "url": "https://jobs.hopkinsmedicine.org/job/96971/physician-assistant-neurosurgery-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
-    "posted_date": "2026-04-03",
-    "is_new_grad_friendly": true,
-    "match_reason": "New Grad Welcome: 'physician assistant i'",
-    "hub": "MD",
-    "probability": "high",
-    "specialty": "Surgery",
-    "is_top_specialty": true,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": "Rotating",
-    "requirements": [
-      "Inpatient",
-      "On-Call"
     ]
   },
   {
@@ -423,6 +329,100 @@
     ]
   },
   {
+    "id": "a2b035bac11e",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "Physician Assistant I - Trauma",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/92763/physician-asst-trauma-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2025-11-10",
+    "is_new_grad_friendly": true,
+    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "hub": "MD",
+    "probability": "high",
+    "specialty": "Emergency Medicine (ER)",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
+      "ACLS",
+      "ATLS",
+      "BLS",
+      "Inpatient",
+      "On-Call"
+    ]
+  },
+  {
+    "id": "7afb2d572114",
+    "hospital": "Suburban Hospital (Johns Hopkins)",
+    "title": "Physician Assistant I - Neurosurgery",
+    "location": "Bethesda, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/96971/physician-assistant-neurosurgery-advanced-practice-providers-us-md-bethesda-suburban-hospital/",
+    "posted_date": "2026-04-03",
+    "is_new_grad_friendly": true,
+    "match_reason": "New Grad Welcome: 'physician assistant i'",
+    "hub": "MD",
+    "probability": "high",
+    "specialty": "Surgery",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Rotating",
+    "requirements": [
+      "Inpatient",
+      "On-Call"
+    ]
+  },
+  {
+    "id": "29d755231a79",
+    "hospital": "Johns Hopkins Medicine (Johns Hopkins Hospital)",
+    "title": "APP (NP or PA) Oncology Inpatient",
+    "location": "Baltimore, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/105742/app-np-or-pa-oncology-inpatient-advanced-practice-providers-us-md-baltimore-johns-hopkins-hospital/",
+    "posted_date": "2026-12-28",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "MD",
+    "probability": "moderate",
+    "specialty": "General / Inpatient",
+    "is_top_specialty": false,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": "Nights",
+    "requirements": [
+      "Inpatient"
+    ]
+  },
+  {
+    "id": "6f0263094020",
+    "hospital": "Johns Hopkins Medicine (Johns Hopkins Bayview Medical Center)",
+    "title": "Physician Assistant Resident - Emergency Medicine",
+    "location": "Baltimore, MD",
+    "url": "https://jobs.hopkinsmedicine.org/job/104198/physician-assistant-resident-emergency-medicine-physician-assistant-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+    "posted_date": "2026-11-09",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "MD",
+    "probability": "moderate",
+    "specialty": "Emergency Medicine (ER)",
+    "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": null,
+    "requirements": [
+      "Trauma",
+      "ICU / Critical Care"
+    ]
+  },
+  {
     "id": "e9365c600a69",
     "hospital": "Inova Fairfax Hospital (VA)",
     "title": "Pediatric Electrophysiologist Nurse Practitioner (NP) or Physician Assistant (PA)",
@@ -441,28 +441,6 @@
     "salary_min_annual": null,
     "shift": null,
     "requirements": []
-  },
-  {
-    "id": "878bc82e4025",
-    "hospital": "Inova Fairfax Hospital (VA)",
-    "title": "Pediatric Cardiac ICU, Nurse Practitioner (NP) and Physician Assistant (PA)",
-    "location": "Fairfax, VA",
-    "url": "https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/669949",
-    "posted_date": "2026-12-18",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "VA",
-    "probability": "moderate",
-    "specialty": "Critical Care / ICU",
-    "is_top_specialty": false,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": null,
-    "requirements": [
-      "ICU / Critical Care"
-    ]
   },
   {
     "id": "3f5455345fa8",
@@ -503,6 +481,28 @@
     "salary_min_annual": null,
     "shift": "Days",
     "requirements": []
+  },
+  {
+    "id": "878bc82e4025",
+    "hospital": "Inova Fairfax Hospital (VA)",
+    "title": "Pediatric Cardiac ICU, Nurse Practitioner (NP) and Physician Assistant (PA)",
+    "location": "Fairfax, VA",
+    "url": "https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/669949",
+    "posted_date": "2026-12-18",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "VA",
+    "probability": "moderate",
+    "specialty": "Critical Care / ICU",
+    "is_top_specialty": false,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": null,
+    "requirements": [
+      "ICU / Critical Care"
+    ]
   },
   {
     "id": "df2126bcc461",
@@ -611,26 +611,6 @@
     "requirements": []
   },
   {
-    "id": "6dae7c80a830",
-    "hospital": "Inova Health System",
-    "title": "Inova Cares Families Herndon - Advanced Practice Provider (NP/PA)",
-    "location": "Herndon, VA",
-    "url": "https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/695291",
-    "posted_date": "2026-12-29",
-    "is_new_grad_friendly": true,
-    "match_reason": "Standard PA listing (typical hospital boilerplate)",
-    "hub": "VA",
-    "probability": "moderate",
-    "specialty": "General / Inpatient",
-    "is_top_specialty": false,
-    "is_outside_nyc": false,
-    "borough_tag": null,
-    "salary_range": null,
-    "salary_min_annual": null,
-    "shift": null,
-    "requirements": []
-  },
-  {
     "id": "5f6da4eef4cb",
     "hospital": "Inova Health System",
     "title": "Orthopedic Spine APP (NP/PA)",
@@ -643,6 +623,26 @@
     "probability": "moderate",
     "specialty": "Surgery",
     "is_top_specialty": true,
+    "is_outside_nyc": false,
+    "borough_tag": null,
+    "salary_range": null,
+    "salary_min_annual": null,
+    "shift": null,
+    "requirements": []
+  },
+  {
+    "id": "6dae7c80a830",
+    "hospital": "Inova Health System",
+    "title": "Inova Cares Families Herndon - Advanced Practice Provider (NP/PA)",
+    "location": "Herndon, VA",
+    "url": "https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/695291",
+    "posted_date": "2026-12-29",
+    "is_new_grad_friendly": true,
+    "match_reason": "Standard PA listing (typical hospital boilerplate)",
+    "hub": "VA",
+    "probability": "moderate",
+    "specialty": "General / Inpatient",
+    "is_top_specialty": false,
     "is_outside_nyc": false,
     "borough_tag": null,
     "salary_range": null,
